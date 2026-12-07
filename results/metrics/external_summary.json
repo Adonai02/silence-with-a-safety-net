@@ -1,0 +1,73 @@
+{
+  "model": "fcn_sqi",
+  "seed": 0,
+  "alpha_used": 0.05,
+  "auc": [
+    0.9278134474763687,
+    0.8947489171918284,
+    0.9598122850469689
+  ],
+  "score": 74.2782152230971,
+  "realized_risk": [
+    0.020134228187919462,
+    0.004171565250226099,
+    0.05771155046603661
+  ],
+  "true_silenced_count": 3,
+  "n_true": 89,
+  "n_quiet": 149,
+  "fa_suppressed": 0.5793650793650794,
+  "guarantee_held": true,
+  "held_by_alpha_all_seeds": {
+    "0.10": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "0.05": [
+      true,
+      null,
+      true,
+      true,
+      true
+    ],
+    "0.02": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "0.01": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "recalibrated": {
+    "alpha": 0.05,
+    "violation_rate": 0.0,
+    "fa_suppressed": 0.0,
+    "certified_rate": 0.0,
+    "n_splits": 100,
+    "by_alpha": {
+      "0.05": {
+        "n_splits": 100,
+        "certified_rate": 0.0,
+        "violation_rate": 0.0,
+        "fa_suppressed": 0.0
+      },
+      "0.10": {
+        "n_splits": 100,
+        "certified_rate": 0.63,
+        "violation_rate": 0.0,
+        "fa_suppressed": 0.3955555555555555
+      }
+    }
+  },
+  "vtac_test_auc_same_seed": 0.9462181318100075
+}

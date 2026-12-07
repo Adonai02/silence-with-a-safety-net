@@ -1,0 +1,35 @@
+{
+  "id": "E4",
+  "story": "Bed 12, the one that got away",
+  "record": "80742f",
+  "event": "80742f_2076",
+  "dataset": "VTaC",
+  "label": "true",
+  "p_true": 0.0011,
+  "decision": "QUIET",
+  "reason": "ECG lead II looks like noise \u00b7 ECG rate 161/min but pulse 65/min on both arterial and pleth waves",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": [
+    {
+      "annotator": 2,
+      "record": "80742f",
+      "event": "80742f_2076",
+      "decision": "TRUE",
+      "is_adjudication": false
+    },
+    {
+      "annotator": 3,
+      "record": "80742f",
+      "event": "80742f_2076",
+      "decision": "TRUE",
+      "is_adjudication": false
+    }
+  ],
+  "card_png": "results/figures/png/fig_examples_E4.png",
+  "card_clean_png": "results/figures/png/fig_examples_E4_clean.png",
+  "quick": false
+}

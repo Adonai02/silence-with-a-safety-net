@@ -1,0 +1,824 @@
+event,split,p,decision,reason
+004f0c_2475,test,0.005577094852924347,QUIET,Pulse steady at 107/min on both arterial and pleth waves
+004f0c_2533,test,0.001201672712340951,QUIET,Arterial pulse steady at 104/min
+004f0c_3642,test,0.03268694132566452,QUIET,Pleth pulse steady at 91/min · ECG rate 146/min but pleth pulse 91/min
+004f0c_3644,test,0.03915271535515785,QUIET,Pleth pulse steady at 94/min
+009145_0042,test,0.367157518863678,SOUND,rhythm consistent with VT
+02898a_0042,test,0.5214174389839172,SOUND,Lead II shows a clear fast run (168/min)
+02898a_0066,test,0.6934524774551392,SOUND,Lead II shows a clear fast run (176/min) · pleth pulse irregular
+02898a_0076,test,0.46942710876464844,SOUND,Pleth pulse strength falling · lead II shows a clear fast run (162/min) · pleth pulse irregular
+02898a_0093,test,0.5876785516738892,SOUND,Lead II shows a clear fast run (174/min) · pleth pulse irregular
+02898a_0102,test,0.49412837624549866,SOUND,Lead II shows a clear fast run (168/min) · pleth pulse irregular · lead V shows a clear fast run (160/min)
+02cf88_0051,test,0.031717460602521896,QUIET,Arterial pulse steady at 70/min
+02cf88_0071,test,0.015308883972465992,QUIET,Arterial pulse steady at 99/min · the two ECG leads disagree
+02cf88_0082,test,0.041770223528146744,QUIET,Pulse steady at 94/min on both arterial and pleth waves · ECG lead II looks like noise
+03abd6_0294,test,0.07984552532434464,DEFER,ECG lead V looks like noise
+0613e6_0041,test,0.03658599406480789,QUIET,Arterial pulse steady at 79/min
+0613e6_0314,test,0.41526874899864197,SOUND,rhythm consistent with VT
+062b3a_0140,test,0.8787083625793457,SOUND,Pulse irregular on both arterial and pleth waves · arterial pulse strength falling
+07acb4_1156,test,0.6604490876197815,SOUND,rhythm consistent with VT
+07ed7b_0368,test,0.8242667317390442,SOUND,Pleth pulse irregular · lead V shows a clear fast run (131/min)
+097a2e_0246,test,0.9528599977493286,SOUND,Pulse irregular on both arterial and pleth waves · pleth pulse strength falling
+097d49_0008,test,0.07719607651233673,DEFER,no single clear signal cue
+097d49_0010,test,0.18859253823757172,DEFER,no single clear signal cue
+097d49_0023,test,0.07893278449773788,DEFER,ECG lead II looks like noise
+097d49_0027,test,0.008769769221544266,QUIET,Pleth pulse steady at 82/min · ECG rate 140/min but pleth pulse 82/min
+0a4417_0125,test,0.007202088832855225,QUIET,Pleth pulse steady at 88/min · the two ECG leads disagree
+0a4417_0142,test,0.7509703040122986,SOUND,Pleth pulse strength falling · both leads show a fast run of beats · lead I shows a clear fast run (197/min)
+0d4402_0062,test,0.0075142220593988895,QUIET,ECG leads II and V look like noise · pleth pulse steady at 84/min
+0d4402_1052,test,0.0015698994975537062,QUIET,Arterial pulse steady at 135/min · ECG leads II and V look like noise
+0f0a05_0076,test,0.9729022979736328,SOUND,Lead II shows a clear fast run (131/min) · pleth pulse irregular · lead V shows a clear fast run (131/min)
+0f0a05_0083,test,0.9701501727104187,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (168/min) · pleth pulse irregular
+0f0a05_0095,test,0.9406379461288452,SOUND,Lead II shows a clear fast run (138/min) · lead V shows a clear fast run (138/min)
+0f0a05_0108,test,0.9282206892967224,SOUND,Pleth pulse irregular
+0f0a05_0146,test,0.9466876983642578,SOUND,Pleth pulse irregular
+0f638f_0013,test,0.05887362360954285,DEFER,Pleth pulse steady at 70/min · ECG rate 157/min but pleth pulse 70/min
+0f638f_0016,test,0.021093051880598068,QUIET,Pleth pulse steady at 74/min
+0f638f_0017,test,0.03738603740930557,QUIET,Pleth pulse steady at 72/min · ECG leads II and I look like noise
+0f638f_0018,test,0.0206849817186594,QUIET,Pleth pulse steady at 72/min
+0fec9e_0097,test,0.0012956372229382396,QUIET,Arterial pulse steady at 64/min · ECG rate 137/min but pulse only 64/min (arterial) and 83/min (pleth)
+0fec9e_0108,test,0.8609874844551086,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (135/min)
+1028bb_0018,test,0.3220785856246948,SOUND,Pleth pulse irregular · lead II flat or disconnected
+1028bb_0019,test,0.06545452028512955,DEFER,Pleth pulse steady at 115/min · lead V flat or disconnected
+1028bb_0050,test,0.10877777636051178,DEFER,Pleth pulse steady at 119/min · ECG leads II and V look like noise
+105bad_0007,test,0.5420461297035217,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (151/min) · pleth pulse irregular
+105bad_0333,test,0.9438650012016296,SOUND,Lead II shows a clear fast run (178/min) · pleth pulse irregular
+108c4d_4582,test,0.08750065416097641,DEFER,ECG rate 123/min but pleth pulse 24/min
+108c4d_6282,test,0.3448127806186676,SOUND,Pulse irregular on both arterial and pleth waves
+108c4d_6499,test,0.35191217064857483,SOUND,Pleth pulse strength falling
+108c4d_7034,test,0.0021541211754083633,QUIET,ECG rate 128/min but pleth pulse 107/min
+108c4d_7036,test,0.04218654707074165,QUIET,Pleth pulse strength falling
+10edeb_0015,test,0.0035390814300626516,QUIET,Arterial pulse steady at 57/min
+10edeb_0017,test,0.018750295042991638,QUIET,Arterial pulse steady at 57/min · ECG rate 86/min but arterial pulse 57/min
+10edeb_0036,test,0.3850964903831482,SOUND,Arterial pulse steady at 122/min · pleth pulse irregular
+10edeb_0043,test,0.8586340546607971,SOUND,Arterial pulse steady at 120/min · pleth pulse irregular
+141469_0190,test,0.13054345548152924,DEFER,no single clear signal cue
+1461ec_0655,test,0.09193721413612366,DEFER,ECG rate 133/min but pleth pulse 89/min
+167ae3_13331,test,0.02063669264316559,QUIET,ECG lead II looks like noise
+167ae3_3945,test,0.027781961485743523,QUIET,Arterial pulse steady at 75/min · ECG rate 160/min but pleth pulse 72/min · ECG lead V looks like noise
+167dac_0024,test,0.004127271473407745,QUIET,Arterial pulse steady at 80/min · ECG rate 134/min but pulse only 80/min (arterial) and 73/min (pleth)
+167dac_0045,test,0.0005212001851759851,QUIET,Arterial pulse steady at 80/min · ECG lead V looks like noise · ECG rate 192/min but arterial pulse 80/min
+180ecf_0122,test,0.7854962944984436,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (147/min) · pleth pulse irregular
+186e02_0022,test,0.759483814239502,SOUND,Pleth pulse irregular · lead I shows a clear fast run (210/min)
+186e02_0023,test,0.7423412799835205,SOUND,Lead I shows a clear fast run (174/min) · both leads show a fast run of beats · pleth pulse irregular
+195fb9_0043,test,0.21365408599376678,SOUND,Lead II shows a clear fast run (199/min)
+195fb9_0053,test,0.07854773104190826,DEFER,ECG leads II and I look like noise
+1b1a94_1024,test,0.3206539452075958,SOUND,Pleth pulse irregular · pleth pulse strength falling · lead I shows a clear fast run (206/min)
+1b1a94_1025,test,0.24920141696929932,SOUND,Pleth pulse irregular · pleth pulse strength falling · lead I shows a clear fast run (222/min)
+1b4c5c_0107,test,0.7189242243766785,SOUND,Pleth pulse lost
+1b536a_0199,test,0.8188437819480896,SOUND,Lead II shows a clear fast run (149/min) · pleth pulse irregular · lead V shows a clear fast run (146/min)
+1bd335_0131,test,0.012738661840558052,QUIET,Pleth pulse steady at 80/min · the two ECG leads disagree
+1bd335_0166,test,0.09228216111660004,DEFER,ECG rate 128/min but pleth pulse 80/min
+1d5b47_0093,test,0.3172505795955658,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (180/min) · pleth pulse irregular
+20fcfe_0124,test,0.19015264511108398,DEFER,no single clear signal cue
+2181c7_0036,test,0.007454636041074991,QUIET,Pleth pulse steady at 96/min
+23eac2_0053,test,0.96155846118927,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (193/min) · lead II shows a clear fast run (196/min)
+255c51_0000,test,0.029548026621341705,QUIET,no single clear signal cue
+255c51_0003,test,0.028248632326722145,QUIET,no single clear signal cue
+255c51_0007,test,0.13835471868515015,DEFER,ECG rate 165/min but pleth pulse 109/min
+255c51_0010,test,0.021742500364780426,QUIET,no single clear signal cue
+255c51_0011,test,0.035130929201841354,QUIET,no single clear signal cue
+25e32c_0103,test,0.010106746107339859,QUIET,ECG rate 179/min but pleth pulse 92/min
+25e32c_0196,test,0.040604181587696075,QUIET,ECG lead II looks like noise · ECG rate 144/min but pleth pulse 64/min
+25e32c_0206,test,0.08746352046728134,DEFER,ECG rate 147/min but pleth pulse 61/min
+25e32c_0208,test,0.03086134046316147,QUIET,The two ECG leads disagree · ECG lead II looks like noise · ECG rate 134/min but pleth pulse 53/min
+26a73b_2872,test,0.9040296673774719,SOUND,Lead II shows a clear fast run (134/min) · pleth pulse irregular · lead V shows a clear fast run (135/min)
+29f7ed_0082,test,0.09459161758422852,DEFER,Pleth pulse steady at 62/min
+2b2388_0030,test,0.7860588431358337,SOUND,Pleth pulse irregular · lead V shows a clear fast run (138/min)
+2b2388_0079,test,0.5551816821098328,SOUND,Pleth pulse irregular · lead V shows a clear fast run (133/min)
+2b2388_0088,test,0.7450821995735168,SOUND,Pleth pulse strength falling · pleth pulse irregular · lead V shows a clear fast run (137/min)
+2b2388_0091,test,0.8416333198547363,SOUND,Lead V shows a clear fast run (163/min) · pleth pulse irregular
+2e0240_0050,test,0.1529814600944519,DEFER,The two ECG leads disagree
+2e0240_0110,test,0.011798295192420483,QUIET,Pleth pulse steady at 62/min · the two ECG leads disagree
+2e0240_0124,test,0.31548869609832764,SOUND,Pleth pulse strength falling · pleth pulse irregular · lead V shows a clear fast run (141/min)
+2edae4_0164,test,0.01363406516611576,QUIET,ECG rate 165/min but pleth pulse 43/min
+2edae4_1433,test,0.8458264470100403,SOUND,Both leads show a fast run of beats · pleth pulse strength falling · lead I shows a clear fast run (193/min)
+2edae4_3333,test,0.027042308822274208,QUIET,ECG rate 140/min but pleth pulse 97/min
+2edae4_3535,test,0.9422399997711182,SOUND,rhythm consistent with VT
+2f65e3_0242,test,0.06935801357030869,DEFER,no single clear signal cue
+2f6ea7_0039,test,0.1366855800151825,DEFER,no single clear signal cue
+31593f_0034,test,0.7672314643859863,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (180/min) · pleth pulse irregular
+32406c_0082,test,0.21512147784233093,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (156/min) · lead V shows a clear fast run (155/min)
+3294fd_0015,test,0.40660837292671204,SOUND,rhythm consistent with VT
+333f31_0025,test,0.03402157500386238,QUIET,no single clear signal cue
+342760_0647,test,0.9540154337882996,SOUND,Both leads show a fast run of beats · pleth pulse strength falling · lead I shows a clear fast run (195/min)
+342760_1060,test,0.9254754185676575,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (150/min) · lead I shows a clear fast run (145/min)
+3710f7_0078,test,0.01221317145973444,QUIET,no single clear signal cue
+3a032d_0072,test,0.18822628259658813,DEFER,no single clear signal cue
+3a2e14_0670,test,0.9296554327011108,SOUND,Lead II shows a clear fast run (136/min) · lead V shows a clear fast run (136/min)
+3b7c80_0210,test,0.44284242391586304,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (168/min) · lead II shows a clear fast run (170/min)
+3ba184_0047,test,0.2680900990962982,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (160/min) · lead V shows a clear fast run (165/min)
+3ba184_0049,test,0.2298753559589386,SOUND,rhythm consistent with VT
+3ba184_0051,test,0.10258878767490387,DEFER,no single clear signal cue
+3ba184_0053,test,0.11238701641559601,DEFER,Pleth pulse steady at 84/min
+3ba184_0057,test,0.14589543640613556,DEFER,no single clear signal cue
+3d9a19_0013,test,0.010463525541126728,QUIET,The two ECG leads disagree · pulse steady at 82/min on both arterial and pleth waves
+3f978d_0104,test,0.8294488787651062,SOUND,Lead II shows a clear fast run (139/min)
+3f978d_0105,test,0.8208730816841125,SOUND,rhythm consistent with VT
+3f978d_0304,test,0.869553804397583,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (157/min)
+3f978d_0467,test,0.7343881130218506,SOUND,Lead II shows a clear fast run (152/min)
+3f978d_0469,test,0.887912929058075,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (180/min) · lead II shows a clear fast run (134/min)
+41aad4_0003,test,0.001525646192021668,QUIET,Pleth pulse steady at 99/min · ECG lead II looks like noise · ECG rate 135/min but pleth pulse 99/min
+4284e8_0099,test,0.33131274580955505,SOUND,Pleth pulse strength falling
+4284e8_0103,test,0.4679870009422302,SOUND,Lead II shows a clear fast run (141/min) · pleth pulse irregular · lead V shows a clear fast run (143/min)
+4284e8_0384,test,0.04016838222742081,QUIET,Pleth pulse steady at 74/min · ECG lead II looks like noise · the two ECG leads disagree
+44fc12_0635,test,0.16962093114852905,DEFER,no single clear signal cue
+44fc12_0880,test,0.0033117015846073627,QUIET,ECG leads II and I look like noise
+44fc12_1283,test,0.42212653160095215,SOUND,Pleth pulse strength falling · lead I shows a clear fast run (202/min)
+44fc12_1361,test,0.030436715111136436,QUIET,Pleth pulse strength falling
+44fc12_1446,test,0.025146109983325005,QUIET,Pleth pulse steady at 103/min · ECG lead II looks like noise
+453a56_10738,test,0.01855458691716194,QUIET,Pulse steady at 98/min on both arterial and pleth waves · ECG lead V looks like noise
+453a56_12979,test,0.002617967315018177,QUIET,Pulse steady at 109/min on both arterial and pleth waves · ECG lead V looks like noise
+45d155_0120,test,0.18685202300548553,DEFER,ECG lead II looks like noise
+45d155_0251,test,0.8868778944015503,SOUND,Lead II shows a clear fast run (141/min) · pleth pulse strength falling · ECG rate 113/min but arterial pulse 65/min
+45fd8e_0188,test,0.058374401181936264,DEFER,ECG rate 124/min but pleth pulse 97/min
+45fd8e_0868,test,0.7702869772911072,SOUND,Pleth pulse irregular
+45fd8e_2281,test,0.6255951523780823,SOUND,Lead II shows a clear fast run (143/min) · pleth pulse irregular
+45fd8e_2423,test,0.8638352155685425,SOUND,Pleth pulse strength falling · lead V shows a clear fast run (133/min)
+45fd8e_2696,test,0.884313702583313,SOUND,Pleth pulse irregular · lead II shows a clear fast run (144/min) · ECG rate 134/min but pleth pulse 114/min
+467b4e_0261,test,0.8801568746566772,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (211/min)
+47839a_0510,test,0.5293271541595459,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (181/min) · pleth pulse irregular
+491f65_0105,test,0.7220004200935364,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats · lead V shows a clear fast run (164/min)
+497dea_3950,test,0.027536820620298386,QUIET,Pleth pulse steady at 103/min
+497dea_3952,test,0.15332180261611938,DEFER,Lead II flat or disconnected · lead I flat or disconnected
+4d9e3c_0522,test,0.0035016261972486973,QUIET,Pleth pulse steady at 106/min
+4dabe9_0014,test,0.012181675061583519,QUIET,Pleth pulse steady at 90/min · ECG rate 137/min but pleth pulse 90/min
+4dabe9_0029,test,0.0027929923962801695,QUIET,Pleth pulse steady at 98/min · the two ECG leads disagree · ECG rate 181/min but pleth pulse 98/min
+4dabe9_0031,test,0.014582764357328415,QUIET,ECG rate 131/min but pleth pulse 87/min
+4dabe9_0032,test,0.003171757096424699,QUIET,Pleth pulse steady at 86/min · the two ECG leads disagree
+4ff72f_0279,test,0.05685167759656906,QUIET,ECG rate 203/min but pleth pulse 53/min
+51289e_0080,test,0.8172464370727539,SOUND,Lead II shows a clear fast run (144/min) · pleth pulse irregular
+528079_0015,test,0.00802542082965374,QUIET,Arterial pulse steady at 84/min · ECG lead II looks like noise
+528467_0027,test,0.46213632822036743,SOUND,rhythm consistent with VT
+528467_0034,test,0.052881546318531036,QUIET,ECG lead V looks like noise · ECG rate 97/min but pleth pulse 76/min
+52af17_0031,test,0.5892148613929749,SOUND,Both leads show a fast run of beats · pleth pulse strength falling · lead II shows a clear fast run (152/min)
+52af17_0052,test,0.6065371036529541,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (161/min) · lead I shows a clear fast run (161/min)
+52af17_0090,test,0.7414657473564148,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (157/min) · lead II shows a clear fast run (152/min)
+53c9e0_0057,test,0.9246639013290405,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (167/min)
+53c9e0_0246,test,0.0031695025973021984,QUIET,ECG rate 170/min but pleth pulse 89/min
+54a6d6_0169,test,0.8466299772262573,SOUND,Pulse irregular on both arterial and pleth waves
+54a6d6_0327,test,0.7423036098480225,SOUND,Lead II shows a clear fast run (134/min)
+54ba5e_0002,test,0.030560536310076714,QUIET,Pleth pulse steady at 136/min · ECG rate 136/min but arterial pulse 62/min
+54ba5e_0003,test,0.0029179630801081657,QUIET,Pleth pulse steady at 135/min · ECG lead I looks like noise · the two ECG leads disagree
+5934e6_0307,test,0.8431000113487244,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (147/min)
+5934e6_0505,test,0.675681471824646,SOUND,Lead II shows a clear fast run (138/min) · pulse irregular on both arterial and pleth waves
+5934e6_0528,test,0.7566651701927185,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (145/min)
+5934e6_0560,test,0.8425993919372559,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (148/min)
+5934e6_0568,test,0.4842997193336487,SOUND,Lead II shows a clear fast run (144/min) · pleth pulse irregular
+5a5ade_0139,test,0.5908210277557373,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (179/min)
+5a5ade_0141,test,0.8320613503456116,SOUND,Lead II shows a clear fast run (175/min)
+5a5ade_0645,test,0.8937084674835205,SOUND,Both leads show a fast run of beats
+5a5ade_0686,test,0.12039357423782349,DEFER,no single clear signal cue
+5a6d27_0040,test,0.07386261224746704,DEFER,ECG rate 135/min but pleth pulse 55/min
+5a6d27_0214,test,0.23877516388893127,SOUND,Pleth pulse irregular · ECG rate 130/min but pleth pulse 43/min
+5a6d27_0291,test,0.05453215911984444,QUIET,ECG rate 119/min but pleth pulse 73/min
+5a6d27_0394,test,0.03843889385461807,QUIET,ECG leads II and III look like noise · ECG rate 109/min but pleth pulse 33/min
+5a6d27_1341,test,0.04010174795985222,QUIET,no single clear signal cue
+5ab2f2_0043,test,0.0065416195429861546,QUIET,Pleth pulse steady at 103/min · ECG lead V looks like noise
+5ae421_0989,test,0.003996569197624922,QUIET,Pleth pulse steady at 127/min
+5ae421_1034,test,0.00933852419257164,QUIET,Pleth pulse steady at 127/min
+5ae421_1368,test,0.022569922730326653,QUIET,ECG leads II and I look like noise
+5ae421_1370,test,0.01580318808555603,QUIET,ECG leads II and I look like noise
+5ae421_1372,test,0.0393657311797142,QUIET,no single clear signal cue
+5bbe4b_0348,test,0.012686140835285187,QUIET,Pulse steady at 51/min on both arterial and pleth waves · the two ECG leads disagree
+5dd3df_0366,test,0.07759333401918411,DEFER,no single clear signal cue
+5dd3df_0384,test,0.050969090312719345,QUIET,no single clear signal cue
+5dd3df_0385,test,0.1070227101445198,DEFER,ECG leads II and V look like noise
+5dd3df_0386,test,0.05521390959620476,QUIET,no single clear signal cue
+5f9cbe_0009,test,0.9099661707878113,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (178/min) · lead V shows a clear fast run (178/min)
+62fb4f_0239,test,0.0049738045781850815,QUIET,Pleth pulse steady at 47/min · ECG rate 154/min but pleth pulse 47/min
+62fb4f_0293,test,0.8652785420417786,SOUND,Lead II shows a clear fast run (141/min) · pulse irregular on both arterial and pleth waves · lead V shows a clear fast run (141/min)
+62fb4f_0305,test,0.09979894757270813,DEFER,Arterial pulse steady at 58/min · ECG rate 111/min but pulse 58/min on both arterial and pleth waves
+62fb4f_0342,test,0.0505233071744442,QUIET,Arterial pulse steady at 56/min · ECG rate 116/min but pulse 56/min on both arterial and pleth waves
+638c25_2869,test,0.006260174326598644,QUIET,Pleth pulse steady at 109/min · ECG rate 176/min but pleth pulse 109/min
+6459cf_0088,test,0.07137582451105118,DEFER,no single clear signal cue
+654c76_0034,test,0.2623800039291382,SOUND,Lead V shows a clear fast run (187/min) · lead II shows a clear fast run (162/min) · pleth pulse irregular
+665f0a_0015,test,0.05401761084794998,QUIET,Pleth pulse strength falling
+665f0a_0016,test,0.0061475737020373344,QUIET,ECG rate 170/min but pleth pulse 83/min · pleth pulse strength falling
+665f0a_0027,test,0.006743264384567738,QUIET,Pleth pulse steady at 79/min · ECG rate 127/min but pleth pulse 79/min
+667804_0030,test,0.08067352324724197,DEFER,Arterial pulse steady at 47/min · ECG rate 153/min but pulse only 47/min (arterial) and 59/min (pleth)
+66aae3_7111,test,0.3138575553894043,SOUND,Lead II shows a clear fast run (133/min)
+66aae3_7124,test,0.4471067488193512,SOUND,Lead II shows a clear fast run (133/min) · pulse irregular on both arterial and pleth waves
+66aae3_8121,test,0.013078364543616772,QUIET,ECG rate 167/min but pulse 92/min on both arterial and pleth waves
+66aae3_8153,test,0.01368665136396885,QUIET,ECG rate 151/min but arterial pulse 129/min
+66aae3_8441,test,0.5591998100280762,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats · lead V shows a clear fast run (165/min)
+66ed61_0026,test,0.02745033986866474,QUIET,The two ECG leads disagree
+67b8ac_0257,test,0.05884523689746857,DEFER,ECG lead II looks like noise · ECG rate 134/min but pulse only 78/min (arterial) and 48/min (pleth)
+67b8ac_0311,test,0.009657301940023899,QUIET,Pulse steady at 50/min on both arterial and pleth waves · ECG leads II and I look like noise
+67b8ac_0342,test,0.0060300142504274845,QUIET,Arterial pulse steady at 48/min · ECG lead II looks like noise · the two ECG leads disagree
+6b6a0d_0080,test,0.6816940307617188,SOUND,rhythm consistent with VT
+6b6a0d_0132,test,0.5290042757987976,SOUND,Lead II shows a clear fast run (132/min)
+6dcd07_0023,test,0.0035429783165454865,QUIET,ECG lead II looks like noise · pleth pulse steady at 128/min
+6dcd07_0032,test,0.008292249403893948,QUIET,ECG lead II looks like noise · ECG rate 129/min but pleth pulse 69/min
+6dcd07_0164,test,0.0494234673678875,QUIET,no single clear signal cue
+6e465b_0022,test,0.0013771422673016787,QUIET,Pleth pulse steady at 82/min · ECG lead II looks like noise · ECG rate 170/min but pleth pulse 82/min
+6ed561_0051,test,0.2615852355957031,SOUND,Lead II shows a clear fast run (147/min)
+6ed561_0052,test,0.2726764380931854,SOUND,Lead V shows a clear fast run (172/min)
+6ed561_0058,test,0.05106229707598686,QUIET,ECG leads II and V look like noise
+6ed561_0060,test,0.03155754879117012,QUIET,ECG lead II looks like noise
+6f0e76_1647,test,0.014712595380842686,QUIET,ECG lead V looks like noise
+76182d_0029,test,0.16305379569530487,DEFER,ECG rate 138/min but pleth pulse 90/min
+76e7b3_0042,test,0.8211933970451355,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (160/min) · pleth pulse strength falling
+76e7b3_0049,test,0.6242461204528809,SOUND,Pleth pulse irregular · lead V shows a clear fast run (152/min)
+76e7b3_0062,test,0.6546902656555176,SOUND,Pleth pulse irregular · lead V shows a clear fast run (151/min)
+76e7b3_0068,test,0.8564764857292175,SOUND,Lead II shows a clear fast run (161/min) · pleth pulse irregular · pleth pulse strength falling
+76e7b3_0077,test,0.4434835612773895,SOUND,Lead II shows a clear fast run (154/min) · pleth pulse strength falling · lead V shows a clear fast run (147/min)
+76e7b3_0085,test,0.5155335068702698,SOUND,Lead II shows a clear fast run (160/min) · pleth pulse irregular
+76e7b3_0094,test,0.6479998230934143,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (161/min) · pleth pulse irregular
+76e7b3_0098,test,0.4760096073150635,SOUND,Lead II shows a clear fast run (171/min) · pleth pulse irregular · lead V shows a clear fast run (150/min)
+76e7b3_0099,test,0.5600489974021912,SOUND,Pleth pulse irregular · lead V shows a clear fast run (146/min) · lead II shows a clear fast run (131/min)
+76e7b3_0104,test,0.5749294757843018,SOUND,Pleth pulse irregular · lead V shows a clear fast run (150/min) · pleth pulse strength falling
+76e7b3_0108,test,0.5360838174819946,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (151/min) · pleth pulse irregular
+76e7b3_0122,test,0.9025070667266846,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (168/min) · lead V shows a clear fast run (151/min)
+77136c_0109,test,0.13713817298412323,DEFER,ECG lead I looks like noise · the two ECG leads disagree · ECG rate 133/min but pleth pulse 72/min
+77136c_0249,test,0.5041046142578125,SOUND,Pleth pulse irregular · lead I flat or disconnected
+794ad4_0217,test,0.011390152387320995,QUIET,ECG lead I looks like noise · the two ECG leads disagree
+79c471_0056,test,0.002993396483361721,QUIET,ECG rate 124/min but pleth pulse 101/min
+79c471_0246,test,0.01576981134712696,QUIET,ECG rate 150/min but pleth pulse 88/min
+79c471_2330,test,0.2357218712568283,SOUND,rhythm consistent with VT
+7a9471_0191,test,0.04093446955084801,QUIET,Arterial pulse steady at 104/min
+7f641f_0019,test,0.06738914549350739,DEFER,no single clear signal cue
+7f641f_0160,test,0.7171028256416321,SOUND,Pleth pulse irregular
+7f641f_0375,test,0.026073729619383812,QUIET,no single clear signal cue
+7f641f_0441,test,0.012075364589691162,QUIET,ECG rate 153/min but pleth pulse 76/min
+80742f_2050,test,0.8087287545204163,SOUND,Lead II shows a clear fast run (140/min) · pulse irregular on both arterial and pleth waves
+80742f_2072,test,0.5692989230155945,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (152/min) · lead V shows a clear fast run (152/min)
+80742f_2076,test,0.0011332710273563862,QUIET,ECG lead II looks like noise · ECG rate 161/min but pulse 65/min on both arterial and pleth waves
+80742f_2080,test,0.7417892813682556,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (163/min)
+80742f_2081,test,0.8768722414970398,SOUND,Both leads show a fast run of beats · pulse irregular on both arterial and pleth waves
+812446_0285,test,0.7953972220420837,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (164/min) · lead II shows a clear fast run (166/min)
+815f94_0073,test,0.025860631838440895,QUIET,ECG rate 127/min but pleth pulse 66/min
+81b012_0470,test,0.7823300957679749,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (135/min)
+8234d1_0170,test,0.00589129189029336,QUIET,Pleth pulse strength falling
+859a6a_0321,test,0.06763487309217453,DEFER,ECG rate 140/min but pleth pulse 118/min
+859a6a_5703,test,0.21096134185791016,SOUND,Arterial pulse steady at 134/min · both leads show a fast run of beats · pleth pulse irregular
+859a6a_6096,test,0.004306219518184662,QUIET,Pulse steady at 132/min on both arterial and pleth waves
+859a6a_6099,test,0.0010838545858860016,QUIET,Pulse steady at 133/min on both arterial and pleth waves
+866cd1_0155,test,0.015025930479168892,QUIET,Arterial pulse steady at 100/min
+86ad8f_0017,test,0.17098701000213623,DEFER,The two ECG leads disagree · ECG rate 105/min but pleth pulse 60/min
+86ad8f_0246,test,0.06204311177134514,DEFER,ECG rate 65/min but pleth pulse 45/min · pleth pulse strength falling
+86ad8f_0249,test,0.06616862863302231,DEFER,Pleth pulse strength falling
+86bbbc_0189,test,0.03299763798713684,QUIET,no single clear signal cue
+86bbbc_0201,test,0.017792969942092896,QUIET,The two ECG leads disagree
+888e8a_0127,test,0.12580494582653046,DEFER,Pleth pulse steady at 101/min
+888e8a_0128,test,0.29935207962989807,SOUND,Lead I shows a clear fast run (249/min)
+888e8a_0130,test,0.3346666395664215,SOUND,Lead II shows a clear fast run (134/min)
+8af63e_0184,test,0.003530884627252817,QUIET,Pulse steady at 89/min on both arterial and pleth waves
+8af63e_0202,test,0.004709232598543167,QUIET,Arterial pulse steady at 95/min · ECG leads II and V look like noise
+8af63e_0504,test,0.07143805176019669,DEFER,Pulse steady at 115/min on both arterial and pleth waves · the two ECG leads disagree
+8af63e_0647,test,0.0011088253231719136,QUIET,Arterial pulse steady at 106/min
+8af63e_0865,test,0.17561323940753937,DEFER,Arterial pulse steady at 95/min · ECG lead II looks like noise
+8b1d42_0031,test,0.24473342299461365,SOUND,Both leads show a fast run of beats · pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (156/min)
+8c1f64_0008,test,0.12078209221363068,DEFER,ECG rate 86/min but pleth pulse 30/min
+8cedaf_0059,test,0.04607698693871498,QUIET,ECG rate 91/min but pleth pulse 43/min
+8cedaf_0139,test,0.0066238269209861755,QUIET,ECG leads II and V look like noise
+8cedaf_0147,test,0.09769219160079956,DEFER,Pleth pulse steady at 102/min
+8d8d82_0112,test,0.908410906791687,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (181/min) · lead II shows a clear fast run (181/min)
+8dc2c4_0057,test,0.18053480982780457,DEFER,ECG rate 86/min but pleth pulse 57/min
+8eaf47_0431,test,0.6042885780334473,SOUND,Both leads show a fast run of beats · pleth pulse strength falling · pulse irregular on both arterial and pleth waves
+8f5f43_0171,test,0.7407286167144775,SOUND,Pulse irregular on both arterial and pleth waves
+8f5f43_0178,test,0.7927024364471436,SOUND,Pulse irregular on both arterial and pleth waves · pleth pulse strength falling
+8f5f43_0332,test,0.9412634968757629,SOUND,Pulse irregular on both arterial and pleth waves · ECG rate 128/min but pleth pulse 107/min
+8f5f43_0480,test,0.8720710873603821,SOUND,Pulse irregular on both arterial and pleth waves · lead I shows a clear fast run (159/min)
+8f5f43_0577,test,0.7601039409637451,SOUND,Pulse irregular on both arterial and pleth waves · arterial pulse strength falling
+8f767d_0049,test,0.34297406673431396,SOUND,Lead II shows a clear fast run (250/min) · lead V shows a clear fast run (243/min)
+8f7c53_0055,test,0.6567575335502625,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (146/min) · lead V shows a clear fast run (155/min)
+8f7c53_0553,test,0.8740323185920715,SOUND,Pleth pulse strength falling · lead V shows a clear fast run (169/min) · pleth pulse irregular
+8f7c53_0728,test,0.27035748958587646,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (176/min) · lead II shows a clear fast run (176/min)
+8f7c53_0822,test,0.7052567005157471,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (171/min) · lead V shows a clear fast run (176/min)
+8f7c53_0837,test,0.21214284002780914,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (195/min) · pleth pulse irregular
+902590_0832,test,0.8947588801383972,SOUND,rhythm consistent with VT
+902590_1107,test,0.8437310457229614,SOUND,Lead I flat or disconnected
+902590_1108,test,0.8573548197746277,SOUND,Lead I flat or disconnected
+902590_1109,test,0.7263667583465576,SOUND,Lead I flat or disconnected · lead II flat or disconnected
+92ebb4_0040,test,0.04291604086756706,QUIET,ECG rate 100/min but pleth pulse 69/min
+92fc27_0348,test,0.08145155012607574,DEFER,no single clear signal cue
+969200_0015,test,0.005323025397956371,QUIET,Arterial pulse steady at 96/min · ECG rate 169/min but pulse only 96/min (arterial) and 70/min (pleth)
+98aab7_0052,test,0.03376871347427368,QUIET,Pleth pulse steady at 64/min · ECG lead V looks like noise
+98ccdd_0130,test,0.15528561174869537,DEFER,ECG rate 116/min but pleth pulse 81/min
+996dc7_0013,test,0.009046219289302826,QUIET,Arterial pulse steady at 86/min · ECG rate 170/min but pulse 82–86/min on both arterial and pleth waves
+996dc7_0151,test,0.0038778914604336023,QUIET,ECG leads II and V look like noise · pulse steady at 62/min on both arterial and pleth waves
+996dc7_0153,test,0.025128528475761414,QUIET,Pulse steady at 63/min on both arterial and pleth waves · the two ECG leads disagree · ECG rate 176/min but pleth pulse 63/min
+996dc7_0300,test,0.003469630144536495,QUIET,Pulse steady at 53/min on both arterial and pleth waves · ECG rate 148/min but pleth pulse 53/min
+9a5e2d_0111,test,0.8996857404708862,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats · lead I shows a clear fast run (181/min)
+9a5e2d_0797,test,0.5358448028564453,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (197/min) · lead II shows a clear fast run (191/min)
+9b5117_2212,test,0.46618151664733887,SOUND,Pleth pulse strength falling · pleth pulse irregular
+9b5117_2510,test,0.8594164848327637,SOUND,rhythm consistent with VT
+9b5117_2522,test,0.862286388874054,SOUND,Pleth pulse strength falling · arterial pulse irregular · ECG rate 190/min but pleth pulse 70/min
+9b5117_4672,test,0.8620867729187012,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (144/min)
+9b5117_4871,test,0.9052659273147583,SOUND,Arterial pulse irregular · both leads show a fast run of beats · lead II shows a clear fast run (180/min)
+9b90c2_0158,test,0.011753863655030727,QUIET,no single clear signal cue
+9be76a_0103,test,0.0017982928548008204,QUIET,Pleth pulse steady at 93/min
+9be76a_0117,test,0.0013299380661919713,QUIET,Pleth pulse steady at 94/min · ECG lead II looks like noise
+9be76a_0169,test,0.04717390239238739,QUIET,no single clear signal cue
+9bf289_0830,test,0.01905182935297489,QUIET,The two ECG leads disagree · ECG rate 158/min but pulse only 102/min (arterial) and 79/min (pleth)
+9f2987_1190,test,0.8755338191986084,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats · lead V shows a clear fast run (190/min)
+a06fbf_0373,test,0.0017005313420668244,QUIET,Arterial pulse steady at 123/min · ECG leads II and I look like noise
+a06fbf_0500,test,0.43844175338745117,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (183/min) · lead II shows a clear fast run (185/min)
+a06fbf_0533,test,0.0012236626353114843,QUIET,Pulse steady at 117/min on both arterial and pleth waves
+a0ee86_0019,test,0.10711029171943665,DEFER,Pleth pulse strength falling · ECG rate 99/min but pleth pulse 68/min
+a0ee86_0029,test,0.014637310989201069,QUIET,Pleth pulse steady at 52/min
+a0ee86_0070,test,0.09499915689229965,DEFER,Pleth pulse steady at 68/min · the two ECG leads disagree · ECG rate 160/min but pleth pulse 68/min
+a0ee86_0075,test,0.010517953895032406,QUIET,Pleth pulse steady at 68/min · ECG rate 121/min but pleth pulse 68/min
+a11da1_3298,test,0.032847173511981964,QUIET,Arterial pulse steady at 80/min · ECG rate 118/min but pulse only 80/min (arterial) and 66/min (pleth)
+a11da1_3942,test,0.023452576249837875,QUIET,Pulse steady at 89/min on both arterial and pleth waves
+a11da1_4358,test,0.14031481742858887,DEFER,ECG rate 176/min but pleth pulse 89/min
+a11da1_7379,test,0.9214461445808411,SOUND,Both leads show a fast run of beats · pleth pulse irregular
+a11da1_7388,test,0.6863018870353699,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (156/min) · pleth pulse irregular
+a1a906_0038,test,0.06643310934305191,DEFER,no single clear signal cue
+a1f11f_0149,test,0.00031205095001496375,QUIET,Arterial pulse steady at 102/min · ECG lead V looks like noise
+a241ee_0831,test,0.3971253037452698,SOUND,Pulse irregular on both arterial and pleth waves · lead aVR shows a clear fast run (163/min)
+a259c6_4629,test,0.6386876702308655,SOUND,Pleth pulse irregular
+a259c6_4839,test,0.8775844573974609,SOUND,Lead II shows a clear fast run (141/min) · pleth pulse irregular · lead V shows a clear fast run (138/min)
+a259c6_4865,test,0.9221269488334656,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (182/min)
+a259c6_4872,test,0.9394646883010864,SOUND,Both leads show a fast run of beats · pleth pulse irregular
+a259c6_4940,test,0.012646414339542389,QUIET,Pleth pulse steady at 70/min · ECG lead II looks like noise · ECG rate 116/min but pleth pulse 70/min
+a32fdb_1334,test,0.7267040014266968,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (260/min)
+a32fdb_3120,test,0.03861664980649948,QUIET,no single clear signal cue
+a32fdb_4805,test,0.021935995668172836,QUIET,no single clear signal cue
+a32fdb_4815,test,0.20113596320152283,SOUND,Lead I shows a clear fast run (205/min)
+a32fdb_4834,test,0.10207241028547287,DEFER,no single clear signal cue
+a3a527_0588,test,0.21859565377235413,SOUND,Pleth pulse irregular
+a42432_0027,test,0.07731164991855621,DEFER,The two ECG leads disagree · ECG rate 132/min but pulse 59/min on both arterial and pleth waves
+a42432_0092,test,0.15366506576538086,DEFER,The two ECG leads disagree · ECG rate 115/min but pulse 61/min on both arterial and pleth waves
+a42432_0138,test,0.05144624412059784,QUIET,ECG rate 133/min but pulse 64/min on both arterial and pleth waves
+a43688_0145,test,0.03651740774512291,QUIET,ECG rate 179/min but pleth pulse 91/min · ECG lead II looks like noise
+a7f769_0051,test,0.2812727391719818,SOUND,Pleth pulse strength falling · both leads show a fast run of beats · lead V flat or disconnected
+a7f769_0059,test,0.7261762619018555,SOUND,Both leads show a fast run of beats · pleth pulse irregular · lead V shows a clear fast run (233/min)
+a7f769_0062,test,0.688331663608551,SOUND,Both leads show a fast run of beats · pleth pulse irregular · lead V shows a clear fast run (252/min)
+a87064_0103,test,0.0813099667429924,DEFER,no single clear signal cue
+a87064_0108,test,0.22254090011119843,SOUND,rhythm consistent with VT
+a87064_0111,test,0.6260099411010742,SOUND,Pleth pulse irregular
+a8e34c_0087,test,0.11677861958742142,DEFER,Arterial pulse steady at 57/min · ECG rate 134/min but pulse only 57/min (arterial) and 66/min (pleth)
+a8e34c_0122,test,0.009739400818943977,QUIET,no single clear signal cue
+a8e34c_0156,test,0.04766049608588219,QUIET,Pulse steady at 57/min on both arterial and pleth waves · ECG rate 158/min but pleth pulse 57/min
+aa2248_0017,test,0.0036434379871934652,QUIET,Arterial pulse steady at 67/min · the two ECG leads disagree · ECG lead V looks like noise
+aa90d1_0019,test,0.07193125039339066,DEFER,Pleth pulse steady at 49/min · ECG rate 125/min but pleth pulse 49/min
+ab92b0_0032,test,0.0017481402028352022,QUIET,Pleth pulse steady at 120/min · ECG leads II and V look like noise
+abadce_0096,test,0.0009370092302560806,QUIET,Pulse steady at 99/min on both arterial and pleth waves
+abadce_0099,test,0.0009592404821887612,QUIET,Arterial pulse steady at 96/min · the two ECG leads disagree · ECG rate 156/min but pleth pulse 94/min
+abadce_0112,test,0.05062878131866455,QUIET,Lead V flat or disconnected
+abcf18_0103,test,0.07863080501556396,DEFER,ECG leads II and V look like noise
+adf314_0044,test,0.00878027081489563,QUIET,ECG leads II and V look like noise · ECG rate 127/min but pleth pulse 85/min
+adf314_0046,test,0.002859403844922781,QUIET,ECG rate 128/min but pleth pulse 102/min
+adf314_0053,test,0.028477944433689117,QUIET,The two ECG leads disagree · ECG lead II looks like noise · ECG rate 129/min but pleth pulse 89/min
+adf314_0055,test,0.24607402086257935,SOUND,Pleth pulse irregular · lead II shows a clear fast run (142/min)
+af50c5_0777,test,0.27939167618751526,SOUND,Lead I shows a clear fast run (138/min) · pleth pulse irregular
+b1f0fc_0211,test,0.3454085886478424,SOUND,rhythm consistent with VT
+b25e32_0012,test,0.5468382835388184,SOUND,rhythm consistent with VT
+b34eac_0097,test,0.00915200263261795,QUIET,Arterial pulse steady at 101/min · ECG lead V looks like noise
+b5f57c_0066,test,0.7202269434928894,SOUND,Lead II shows a clear fast run (148/min) · pleth pulse strength falling · lead V shows a clear fast run (147/min)
+b5f57c_0231,test,0.9120765328407288,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (176/min) · lead II shows a clear fast run (171/min)
+b87209_0103,test,0.6473748087882996,SOUND,Pleth pulse irregular
+b8c9b3_0003,test,0.14364641904830933,DEFER,The two ECG leads disagree · ECG lead II looks like noise
+b8c9b3_0293,test,0.328634649515152,SOUND,Lead II shows a clear fast run (134/min)
+b8c9b3_0295,test,0.44902750849723816,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (175/min) · pleth pulse irregular
+b8c9b3_0296,test,0.17051483690738678,DEFER,ECG rate 110/min but pleth pulse 71/min
+ba3513_0163,test,0.01310042291879654,QUIET,Pleth pulse strength falling
+bb6b1d_0708,test,0.7851705551147461,SOUND,Pulse irregular on both arterial and pleth waves · lead V shows a clear fast run (176/min)
+bb7f6d_0944,test,0.6301985383033752,SOUND,Pulse irregular on both arterial and pleth waves · lead I shows a clear fast run (178/min) · lead II shows a clear fast run (188/min)
+bb7f6d_0963,test,0.10206960886716843,DEFER,Pulse steady at 120/min on both arterial and pleth waves · the two ECG leads disagree
+bb7f6d_0965,test,0.12034733593463898,DEFER,Arterial pulse steady at 116/min · the two ECG leads disagree · ECG lead II looks like noise
+bb7f6d_0974,test,0.10830427706241608,DEFER,Pulse steady at 103/min on both arterial and pleth waves · the two ECG leads disagree
+bb7f6d_0982,test,0.4377218186855316,SOUND,Pulse steady at 124/min on both arterial and pleth waves
+bbf5dc_0343,test,0.4514733552932739,SOUND,Lead I shows a clear fast run (142/min)
+bbf5dc_1329,test,0.48213139176368713,SOUND,rhythm consistent with VT
+bbf5dc_1352,test,0.5869698524475098,SOUND,rhythm consistent with VT
+bbf5dc_1427,test,0.4393196403980255,SOUND,Lead II shows a clear fast run (186/min) · lead I shows a clear fast run (186/min)
+bdec2d_0064,test,0.09287633746862411,DEFER,Pulse steady at 74/min on both arterial and pleth waves · ECG rate 108/min but arterial pulse 74/min
+c1f7bb_0092,test,0.03123500943183899,QUIET,The two ECG leads disagree · ECG lead II looks like noise
+c20dc2_0061,test,0.006705073174089193,QUIET,Pulse steady at 71/min on both arterial and pleth waves · ECG rate 115/min but pleth pulse 71/min
+c31f8e_0101,test,0.865216076374054,SOUND,Pleth pulse irregular · lead II shows a clear fast run (133/min)
+c39171_0020,test,0.30523502826690674,SOUND,Pleth pulse steady at 115/min · pulse steady while ECG looks chaotic
+c39171_0021,test,0.3428516387939453,SOUND,Pleth pulse steady at 115/min · pulse steady while ECG looks chaotic
+c39171_0026,test,0.35087668895721436,SOUND,Pleth pulse steady at 112/min
+c39171_0027,test,0.23865224421024323,SOUND,Pleth pulse steady at 112/min
+c3b846_0150,test,0.8747871518135071,SOUND,Lead II shows a clear fast run (151/min) · lead V shows a clear fast run (186/min) · pleth pulse irregular
+c4638b_0031,test,0.20396298170089722,SOUND,Lead II shows a clear fast run (152/min) · pleth pulse irregular · lead V shows a clear fast run (151/min)
+c4638b_0069,test,0.9454159736633301,SOUND,Lead II shows a clear fast run (149/min) · pleth pulse irregular
+c4638b_0109,test,0.7046768069267273,SOUND,Lead II shows a clear fast run (143/min) · lead V shows a clear fast run (147/min) · ECG rate 101/min but pleth pulse 76/min
+c4638b_0118,test,0.4256305694580078,SOUND,Pleth pulse irregular
+c4638b_0123,test,0.10132940113544464,DEFER,no single clear signal cue
+c6504e_3489,test,0.0028078369796276093,QUIET,ECG lead V looks like noise · ECG rate 179/min but pulse only 120/min (arterial) and 127/min (pleth)
+c6504e_4824,test,0.001008333987556398,QUIET,Pulse steady at 120/min on both arterial and pleth waves · the two ECG leads disagree
+cac267_0872,test,0.011228741146624088,QUIET,Pleth pulse steady at 76/min
+cae797_0169,test,0.01891469582915306,QUIET,Lead II flat or disconnected · ECG rate 248/min but pleth pulse 68/min
+cc24b3_0073,test,0.9418699145317078,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (176/min)
+cc24b3_0074,test,0.8764491677284241,SOUND,rhythm consistent with VT
+cc24b3_0087,test,0.9110934734344482,SOUND,Lead II shows a clear fast run (135/min)
+ce1578_0495,test,0.14215467870235443,DEFER,ECG rate 156/min but pleth pulse 76/min
+ce1578_0500,test,0.1864553540945053,DEFER,ECG rate 156/min but pleth pulse 89/min
+cfe739_0024,test,0.002131772693246603,QUIET,ECG lead I looks like noise · ECG rate 179/min but pleth pulse 75/min · pulse steady at 74/min on both arterial and pleth waves
+d004f8_0396,test,0.0022379669826477766,QUIET,ECG rate 135/min but pleth pulse 68/min
+d01ec7_0017,test,0.1309169977903366,DEFER,no single clear signal cue
+d08026_0029,test,0.10695374011993408,DEFER,ECG leads II and I look like noise
+d08026_0034,test,0.007794898469001055,QUIET,ECG leads II and I look like noise · the two ECG leads disagree
+d08e65_0566,test,0.17069874703884125,DEFER,Arterial pulse steady at 102/min
+d253ec_0086,test,0.02179405651986599,QUIET,ECG rate 121/min but pleth pulse 60/min
+d2ada7_0026,test,0.8646225929260254,SOUND,Lead II shows a clear fast run (131/min) · pleth pulse strength falling · pleth pulse irregular
+d4127b_0114,test,0.5331830382347107,SOUND,Lead II shows a clear fast run (141/min) · lead V shows a clear fast run (142/min)
+d42053_2079,test,0.0017325511435046792,QUIET,Pleth pulse steady at 74/min · the two ECG leads disagree · ECG rate 153/min but pleth pulse 74/min
+d42053_5858,test,0.07817418873310089,DEFER,ECG lead II looks like noise
+d642b6_0024,test,0.1920986920595169,SOUND,Lead II shows a clear fast run (174/min) · pleth pulse irregular · lead I shows a clear fast run (192/min)
+d70958_0241,test,0.45542266964912415,SOUND,Arterial pulse irregular · lead II shows a clear fast run (134/min)
+d70958_0385,test,0.7588232755661011,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (133/min)
+d78033_1517,test,0.03124808892607689,QUIET,no single clear signal cue
+d78033_1521,test,0.025872334837913513,QUIET,no single clear signal cue
+d7cfbb_0007,test,0.011685010977089405,QUIET,Pleth pulse steady at 72/min
+d9bfb6_0053,test,0.6305912733078003,SOUND,Lead II shows a clear fast run (174/min) · lead I shows a clear fast run (183/min) · ECG rate 116/min but pleth pulse 90/min
+d9bfb6_0054,test,0.10487858951091766,DEFER,Pulse steady at 90/min on both arterial and pleth waves · ECG lead II looks like noise
+daa9ea_0044,test,0.8086521625518799,SOUND,Pulse irregular on both arterial and pleth waves
+daa9ea_0101,test,0.40944796800613403,SOUND,Pulse irregular on both arterial and pleth waves
+daa9ea_0639,test,0.0009043795289471745,QUIET,Arterial pulse steady at 119/min
+daa9ea_0641,test,0.0006760502583347261,QUIET,Arterial pulse steady at 120/min
+daa9ea_0645,test,0.0009572702692821622,QUIET,Pulse steady at 120/min on both arterial and pleth waves
+db7942_0008,test,0.2503301799297333,SOUND,Pleth pulse irregular · lead II shows a clear fast run (141/min)
+db7fc5_0886,test,0.016821429133415222,QUIET,Pleth pulse steady at 89/min · the two ECG leads disagree
+dc3f8b_0024,test,0.12901301681995392,DEFER,Arterial pulse steady at 79/min
+dd754e_0099,test,0.6412144899368286,SOUND,Lead V shows a clear fast run (167/min) · pleth pulse irregular
+df8187_0050,test,0.007928933948278427,QUIET,Pleth pulse steady at 82/min
+e07c36_0066,test,0.9254900217056274,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (174/min) · lead II shows a clear fast run (179/min)
+e07c36_0783,test,0.6558532118797302,SOUND,Pleth pulse irregular · lead I shows a clear fast run (142/min)
+e07c36_0878,test,0.19009412825107574,DEFER,no single clear signal cue
+e07c36_0921,test,0.9577844142913818,SOUND,Both leads show a fast run of beats · lead I shows a clear fast run (154/min) · pleth pulse irregular
+e07c36_2610,test,0.828869104385376,SOUND,Lead II shows a clear fast run (133/min) · lead I shows a clear fast run (135/min)
+e09c60_2400,test,0.0007896872702986002,QUIET,The two ECG leads disagree
+e100f6_0051,test,0.6313470005989075,SOUND,The two ECG leads disagree · ECG rate 150/min but arterial pulse 119/min
+e11178_0834,test,0.028931109234690666,QUIET,The two ECG leads disagree · ECG lead V looks like noise · ECG rate 111/min but pleth pulse 47/min
+e2aad2_0081,test,0.20847858488559723,SOUND,Lead II flat or disconnected
+e3295f_0040,test,0.13197389245033264,DEFER,ECG rate 98/min but pleth pulse 48/min
+e3295f_0044,test,0.003247454296797514,QUIET,ECG leads II and V look like noise · ECG rate 185/min but pleth pulse 114/min
+e3295f_0105,test,0.09160743653774261,DEFER,Lead II flat or disconnected
+e3c4d9_0343,test,0.12154612690210342,DEFER,no single clear signal cue
+e45a18_0042,test,0.698602020740509,SOUND,Pleth pulse irregular
+e45a18_0105,test,0.7002113461494446,SOUND,Pleth pulse irregular
+e47db1_0066,test,0.02513958141207695,QUIET,ECG rate 110/min but pleth pulse 83/min
+e50b1d_0014,test,0.0019655609503388405,QUIET,Pleth pulse steady at 60/min · ECG lead V looks like noise
+e5843c_5196,test,0.06525998562574387,DEFER,Lead III flat or disconnected · ECG rate 158/min but pleth pulse 138/min
+e5843c_5336,test,0.017325617372989655,QUIET,ECG rate 163/min but pleth pulse 48/min
+e5843c_6620,test,0.14114363491535187,DEFER,ECG rate 156/min but pleth pulse 85/min
+e8517f_0136,test,0.09216491878032684,DEFER,no single clear signal cue
+ebc7c4_0038,test,0.6842317581176758,SOUND,Lead V shows a clear fast run (150/min)
+ed4349_0104,test,0.9713860154151917,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (166/min) · pulse irregular on both arterial and pleth waves
+ed4349_0124,test,0.9744023084640503,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats · lead V shows a clear fast run (173/min)
+eddc25_0101,test,0.09516321867704391,DEFER,ECG rate 93/min but pleth pulse 60/min
+eddc25_0154,test,0.033602286130189896,QUIET,ECG rate 144/min but pleth pulse 70/min
+eddc25_0169,test,0.11030234396457672,DEFER,ECG lead II looks like noise
+eed075_0107,test,0.08475763350725174,DEFER,Pleth pulse steady at 79/min · ECG rate 181/min but pleth pulse 79/min · lead I flat or disconnected
+eed075_0111,test,0.03970310091972351,QUIET,ECG rate 174/min but pleth pulse 96/min
+f11bc9_0345,test,0.5414417386054993,SOUND,Pulse irregular on both arterial and pleth waves
+f15dee_2699,test,0.006832400802522898,QUIET,Arterial pulse steady at 79/min
+f4488e_0206,test,0.015169288963079453,QUIET,Pulse steady at 92/min on both arterial and pleth waves · the two ECG leads disagree
+f7877e_0026,test,0.336374431848526,SOUND,Pleth pulse strength falling · pleth pulse irregular
+f7880c_0044,test,0.006384441629052162,QUIET,Arterial pulse steady at 101/min
+f7880c_0045,test,0.024778345599770546,QUIET,no single clear signal cue
+f8575f_0003,test,0.0033697260078042746,QUIET,The two ECG leads disagree
+f8575f_0006,test,0.00538443261757493,QUIET,The two ECG leads disagree
+f8575f_0007,test,0.005697770044207573,QUIET,The two ECG leads disagree · ECG lead I looks like noise
+f8575f_0009,test,0.002438600640743971,QUIET,ECG lead I looks like noise · ECG rate 94/min but arterial pulse 69/min
+f8575f_0011,test,0.0016529620625078678,QUIET,Pulse steady at 68/min on both arterial and pleth waves · the two ECG leads disagree · ECG lead I looks like noise
+fb7dda_0228,test,0.6085953712463379,SOUND,Lead II shows a clear fast run (135/min) · pleth pulse irregular · ECG rate 109/min but pleth pulse 83/min
+fb7dda_0398,test,0.4974493086338043,SOUND,Lead II shows a clear fast run (135/min)
+fce8b4_0026,test,0.0445747971534729,QUIET,The two ECG leads disagree · ECG rate 149/min but pleth pulse 86/min
+ffad1e_0211,test,0.004358968231827021,QUIET,ECG rate 162/min but pleth pulse 45/min
+v100s,external,0.13771197199821472,DEFER,no single clear signal cue
+v101l,external,0.059050511568784714,DEFER,no single clear signal cue
+v102s,external,0.08360864222049713,DEFER,no single clear signal cue
+v111l,external,0.7391249537467957,SOUND,Pleth pulse irregular
+v113l,external,0.06347949802875519,DEFER,no single clear signal cue
+v115l,external,0.0321662463247776,QUIET,Pleth pulse steady at 60/min · ECG rate 133/min but pleth pulse 60/min
+v119l,external,0.8153939247131348,SOUND,Both leads show a fast run of beats · pulse irregular on both arterial and pleth waves
+v122s,external,0.9057006239891052,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats
+v127l,external,0.8364198207855225,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (149/min) · lead V shows a clear fast run (155/min)
+v128s,external,0.2896921634674072,SOUND,Pleth pulse irregular
+v131l,external,0.9191000461578369,SOUND,Arterial pulse irregular · lead II shows a clear fast run (170/min)
+v132s,external,0.8372464179992676,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (152/min) · pleth pulse irregular
+v133l,external,0.2933911383152008,SOUND,rhythm consistent with VT
+v135l,external,0.09265382587909698,DEFER,ECG rate 88/min but pleth pulse 62/min · pleth pulse strength falling
+v136s,external,0.7630504965782166,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (159/min) · lead V shows a clear fast run (154/min)
+v139l,external,0.7210014462471008,SOUND,rhythm consistent with VT
+v140s,external,0.04801320284605026,QUIET,Arterial pulse steady at 140/min
+v141l,external,0.0054953922517597675,QUIET,no single clear signal cue
+v143l,external,0.06258516013622284,DEFER,ECG leads II and V look like noise · ECG rate 137/min but pleth pulse 41/min
+v146s,external,0.6205102205276489,SOUND,rhythm consistent with VT
+v147l,external,0.007305098231881857,QUIET,Pleth pulse steady at 58/min · ECG lead II looks like noise · ECG rate 146/min but pleth pulse 58/min
+v148s,external,0.005648584105074406,QUIET,Pleth pulse steady at 64/min · ECG rate 126/min but pleth pulse 64/min
+v153l,external,0.01147071085870266,QUIET,Pleth pulse steady at 97/min · the two ECG leads disagree
+v154s,external,0.0016035640146583319,QUIET,Pulse steady at 115/min on both arterial and pleth waves
+v155l,external,0.014719427563250065,QUIET,ECG lead II looks like noise · the two ECG leads disagree
+v158s,external,0.7089589834213257,SOUND,Pleth pulse strength falling · pleth pulse irregular
+v159l,external,0.05276862531900406,QUIET,Pleth pulse steady at 98/min
+v160s,external,0.07240556180477142,DEFER,ECG lead V looks like noise · ECG rate 184/min but pleth pulse 133/min
+v162s,external,0.07183591276407242,DEFER,ECG rate 183/min but pleth pulse 95/min
+v164s,external,0.053439266979694366,QUIET,ECG leads II and V look like noise
+v166s,external,0.002015197416767478,QUIET,Arterial pulse steady at 90/min
+v168s,external,0.003983214031904936,QUIET,Arterial pulse steady at 125/min · ECG rate 125/min but pleth pulse 65/min
+v169l,external,0.005810553207993507,QUIET,Pulse steady at 98/min on both arterial and pleth waves
+v176s,external,0.05738307163119316,DEFER,ECG lead II looks like noise · the two ECG leads disagree
+v177l,external,0.09380859136581421,DEFER,no single clear signal cue
+v179l,external,0.0025256227236241102,QUIET,Arterial pulse steady at 86/min · the two ECG leads disagree
+v180s,external,0.11788476258516312,DEFER,no single clear signal cue
+v181l,external,0.05990816652774811,DEFER,Arterial pulse strength falling
+v182s,external,0.13320153951644897,DEFER,ECG rate 105/min but arterial pulse 39/min
+v188s,external,0.1395980417728424,DEFER,ECG leads II and V look like noise
+v194s,external,0.9730883240699768,SOUND,Both leads show a fast run of beats · lead III shows a clear fast run (176/min) · lead II shows a clear fast run (176/min)
+v197l,external,0.16191978752613068,DEFER,no single clear signal cue
+v198s,external,0.00042947448673658073,QUIET,ECG rate 174/min but pleth pulse 106/min
+v199l,external,0.36556926369667053,SOUND,rhythm consistent with VT
+v200s,external,0.0026292968541383743,QUIET,ECG rate 152/min but pulse 107–111/min on both arterial and pleth waves
+v201l,external,0.33796942234039307,SOUND,Pleth pulse irregular
+v202s,external,0.013813307508826256,QUIET,Arterial pulse steady at 77/min
+v204s,external,0.5044212341308594,SOUND,Lead II shows a clear fast run (144/min) · pleth pulse irregular · lead V flat or disconnected
+v205l,external,0.01197570189833641,QUIET,Arterial pulse steady at 74/min
+v206s,external,0.042492665350437164,QUIET,no single clear signal cue
+v207l,external,0.0025842671748250723,QUIET,Pleth pulse steady at 83/min · ECG leads II and V look like noise
+v210s,external,0.015351913869380951,QUIET,Pleth pulse steady at 127/min
+v211l,external,0.0038378629833459854,QUIET,Pleth pulse steady at 125/min
+v212s,external,0.0007647346355952322,QUIET,Pleth pulse steady at 123/min · ECG leads II and V look like noise
+v217l,external,0.0070426324382424355,QUIET,Pulse steady at 126/min on both arterial and pleth waves · ECG leads II and V look like noise
+v218s,external,0.03950004652142525,QUIET,Pleth pulse steady at 111/min
+v221l,external,0.9271241426467896,SOUND,Both leads show a fast run of beats · arterial pulse irregular · lead II shows a clear fast run (165/min)
+v222s,external,0.009819836355745792,QUIET,The two ECG leads disagree · arterial pulse steady at 80/min · ECG rate 246/min but arterial pulse 80/min
+v224s,external,0.02312435954809189,QUIET,Arterial pulse steady at 80/min · ECG lead II looks like noise
+v230s,external,0.0010386686772108078,QUIET,Pleth pulse steady at 118/min · ECG rate 169/min but pleth pulse 118/min
+v232s,external,0.3858633041381836,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats
+v233l,external,0.06751299649477005,DEFER,ECG leads II and V look like noise · ECG rate 79/min but arterial pulse 47/min
+v241l,external,0.00694499583914876,QUIET,Pulse steady at 62/min on both arterial and pleth waves
+v242s,external,0.08560609072446823,DEFER,ECG rate 127/min but pleth pulse 80/min
+v243l,external,0.2099078893661499,SOUND,Both leads show a fast run of beats · pleth pulse irregular · lead V shows a clear fast run (217/min)
+v244s,external,0.0015168519457802176,QUIET,Pleth pulse steady at 73/min · ECG lead II looks like noise · the two ECG leads disagree
+v245l,external,0.0750260278582573,DEFER,Pleth pulse steady at 68/min
+v246s,external,0.0018455128883942962,QUIET,Pulse steady at 54/min on both arterial and pleth waves
+v247l,external,0.001731945900246501,QUIET,Pulse steady at 74/min on both arterial and pleth waves · ECG lead V looks like noise
+v248s,external,0.005369513761252165,QUIET,Arterial pulse steady at 80/min
+v250s,external,0.11988706141710281,DEFER,ECG rate 122/min but pleth pulse 95/min
+v253l,external,0.7672759294509888,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (168/min) · lead II shows a clear fast run (168/min)
+v254s,external,0.6303965449333191,SOUND,Lead II shows a clear fast run (130/min) · pulse irregular on both arterial and pleth waves
+v255l,external,0.4889148771762848,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (164/min) · lead II shows a clear fast run (164/min)
+v256s,external,0.11607638001441956,DEFER,Pleth pulse steady at 87/min
+v257l,external,0.44027838110923767,SOUND,Pleth pulse irregular
+v258s,external,0.22155402600765228,SOUND,Pleth pulse lost
+v259l,external,6.155584560474381e-05,QUIET,no single clear signal cue
+v262s,external,0.4803900122642517,SOUND,Pleth pulse irregular · lead V shows a clear fast run (205/min)
+v271l,external,0.015744555741548538,QUIET,ECG rate 101/min but pleth pulse 77/min
+v274s,external,0.00043418860877864063,QUIET,Pleth pulse steady at 106/min · ECG lead V looks like noise
+v275l,external,0.44449353218078613,SOUND,Lead V shows a clear fast run (170/min)
+v280s,external,0.007875983603298664,QUIET,Pleth pulse steady at 72/min · ECG lead II looks like noise · the two ECG leads disagree
+v282s,external,0.010200644843280315,QUIET,no single clear signal cue
+v283l,external,0.005678422749042511,QUIET,Arterial pulse steady at 57/min · the two ECG leads disagree · ECG lead V looks like noise
+v289l,external,0.015496604144573212,QUIET,Arterial pulse steady at 78/min
+v290s,external,0.5344464778900146,SOUND,Arterial pulse irregular · lead I shows a clear fast run (131/min) · arterial pulse strength falling
+v291l,external,0.3361625373363495,SOUND,Lead II shows a clear fast run (131/min) · pleth pulse irregular
+v292s,external,0.04162636771798134,QUIET,Pulse steady at 78/min on both arterial and pleth waves
+v293l,external,0.2553124725818634,SOUND,Pleth pulse irregular
+v294s,external,0.012683178298175335,QUIET,Arterial pulse steady at 66/min · ECG rate 152/min but arterial pulse 66/min
+v295l,external,0.1574314683675766,DEFER,Arterial pulse steady at 65/min · ECG rate 131/min but arterial pulse 65/min
+v296s,external,0.012221387587487698,QUIET,ECG lead II looks like noise · ECG rate 191/min but arterial pulse 98/min
+v298s,external,0.016478635370731354,QUIET,The two ECG leads disagree
+v303l,external,0.021915163844823837,QUIET,no single clear signal cue
+v307l,external,0.1710718274116516,DEFER,ECG lead II looks like noise · the two ECG leads disagree
+v309l,external,0.8528755903244019,SOUND,Both leads show a fast run of beats · pulse irregular on both arterial and pleth waves · lead V shows a clear fast run (159/min)
+v312s,external,0.26336294412612915,SOUND,Arterial pulse irregular · ECG rate 98/min but pulse only 190/min (arterial) and 65/min (pleth)
+v316s,external,0.034333162009716034,QUIET,Pleth pulse steady at 80/min
+v317l,external,0.00824972614645958,QUIET,Pleth pulse steady at 79/min
+v318s,external,0.9458471536636353,SOUND,Both leads show a fast run of beats · arterial pulse irregular · lead II shows a clear fast run (153/min)
+v319l,external,0.004068135749548674,QUIET,ECG lead II looks like noise · the two ECG leads disagree · pulse steady at 66/min on both arterial and pleth waves
+v322s,external,0.0938645601272583,DEFER,Pleth pulse strength falling
+v323l,external,0.057753726840019226,DEFER,no single clear signal cue
+v324s,external,0.005036519840359688,QUIET,Pulse steady at 56/min on both arterial and pleth waves
+v325l,external,0.0018963894108310342,QUIET,Pulse steady at 60/min on both arterial and pleth waves
+v326s,external,0.11211742460727692,DEFER,ECG lead V looks like noise
+v327l,external,0.21428079903125763,SOUND,Pleth pulse steady at 82/min
+v328s,external,0.7577089667320251,SOUND,rhythm consistent with VT
+v329l,external,0.388337641954422,SOUND,The two ECG leads disagree · arterial pulse strength falling
+v334s,external,0.18583780527114868,DEFER,no single clear signal cue
+v336s,external,0.20240263640880585,SOUND,Arterial pulse lost
+v337l,external,0.032666463404893875,QUIET,ECG lead V looks like noise
+v338s,external,0.138916477560997,DEFER,Pleth pulse steady at 101/min · ECG lead V looks like noise · the two ECG leads disagree
+v347l,external,0.07274695485830307,DEFER,ECG lead V looks like noise · the two ECG leads disagree
+v348s,external,0.358995646238327,SOUND,Pleth pulse irregular
+v353l,external,0.027074865996837616,QUIET,Arterial pulse steady at 90/min · the two ECG leads disagree · ECG lead V looks like noise
+v354s,external,0.0001660283305682242,QUIET,Pleth pulse steady at 129/min
+v355l,external,0.0005045249126851559,QUIET,no single clear signal cue
+v359l,external,0.009461693465709686,QUIET,Arterial pulse steady at 68/min
+v360s,external,0.021522054448723793,QUIET,Arterial pulse steady at 61/min
+v361l,external,0.08639027178287506,DEFER,Pulse steady at 75/min on both arterial and pleth waves · ECG lead II looks like noise
+v364s,external,0.05737064406275749,DEFER,Pleth pulse steady at 140/min
+v365l,external,0.06892498582601547,DEFER,ECG rate 172/min but pleth pulse 63/min
+v366s,external,0.016996953636407852,QUIET,Pleth pulse steady at 76/min · ECG rate 185/min but pleth pulse 76/min
+v367l,external,0.5983067154884338,SOUND,Lead V shows a clear fast run (158/min) · pleth pulse irregular
+v368s,external,0.9385149478912354,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (192/min) · pleth pulse irregular
+v369l,external,0.7012876868247986,SOUND,Pleth pulse strength falling
+v370s,external,0.00873654242604971,QUIET,no single clear signal cue
+v371l,external,0.1741773784160614,DEFER,Pulse steady at 135/min on both arterial and pleth waves · ECG leads II and V look like noise
+v373l,external,0.09535789489746094,DEFER,no single clear signal cue
+v374s,external,0.01994026079773903,QUIET,Pulse steady at 84/min on both arterial and pleth waves
+v375l,external,0.041467417031526566,QUIET,no single clear signal cue
+v380s,external,0.08791734278202057,DEFER,Pleth pulse steady at 81/min
+v381l,external,0.0009642545483075082,QUIET,Pulse steady at 121/min on both arterial and pleth waves
+v390s,external,0.0031204221304506063,QUIET,Pleth pulse steady at 149/min · ECG leads II and V look like noise
+v392s,external,0.0028439764864742756,QUIET,Arterial pulse steady at 85/min
+v395l,external,0.005757101345807314,QUIET,Pleth pulse steady at 96/min
+v398s,external,0.2284327745437622,SOUND,Lead II shows a clear fast run (157/min) · pleth pulse irregular · pleth pulse strength falling
+v399l,external,0.04201474413275719,QUIET,ECG lead V looks like noise
+v400s,external,0.2836274206638336,SOUND,Lead V flat or disconnected · pleth pulse irregular · lead II flat or disconnected
+v401l,external,0.042664989829063416,QUIET,ECG lead V looks like noise · ECG rate 104/min but pleth pulse 69/min
+v402s,external,0.006212224718183279,QUIET,ECG rate 129/min but pleth pulse 72/min
+v403l,external,0.0028460652101784945,QUIET,no single clear signal cue
+v404s,external,0.7379578948020935,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (159/min) · lead II shows a clear fast run (153/min)
+v405l,external,0.007321111857891083,QUIET,Arterial pulse steady at 156/min · ECG rate 156/min but pleth pulse 55/min
+v419l,external,0.171894833445549,DEFER,no single clear signal cue
+v421l,external,0.3346124291419983,SOUND,Pleth pulse irregular
+v423l,external,0.21912655234336853,SOUND,rhythm consistent with VT
+v426s,external,0.01789727807044983,QUIET,Pleth pulse steady at 74/min
+v427l,external,0.2327090948820114,SOUND,Pleth pulse irregular · lead V shows a clear fast run (158/min) · pleth pulse strength falling
+v431l,external,0.022553132846951485,QUIET,Pleth pulse steady at 87/min · ECG leads II and V look like noise
+v432s,external,0.016176192089915276,QUIET,Pleth pulse steady at 83/min · ECG rate 114/min but pleth pulse 83/min
+v433l,external,0.003941286355257034,QUIET,Pleth pulse steady at 127/min
+v437l,external,0.008009000681340694,QUIET,Arterial pulse steady at 83/min · the two ECG leads disagree
+v438s,external,0.018565665930509567,QUIET,Pleth pulse steady at 78/min · the two ECG leads disagree · ECG lead V looks like noise
+v448s,external,0.8616947531700134,SOUND,Pleth pulse lost
+v452s,external,0.0023536672815680504,QUIET,Pleth pulse steady at 66/min · the two ECG leads disagree · ECG lead II looks like noise
+v453l,external,0.0034713156055659056,QUIET,The two ECG leads disagree · pleth pulse steady at 69/min
+v454s,external,0.004295282997190952,QUIET,Pleth pulse steady at 65/min · ECG lead V looks like noise · the two ECG leads disagree
+v459l,external,0.03959105536341667,QUIET,no single clear signal cue
+v460s,external,0.0008418606012128294,QUIET,Arterial pulse steady at 130/min · ECG lead II looks like noise
+v463l,external,0.06299471110105515,DEFER,ECG lead II looks like noise · the two ECG leads disagree · ECG rate 120/min but arterial pulse 87/min
+v464s,external,0.04922240227460861,QUIET,Arterial pulse steady at 124/min · the two ECG leads disagree
+v466s,external,0.005390140227973461,QUIET,ECG lead II looks like noise
+v470s,external,0.18067330121994019,DEFER,ECG lead II looks like noise · ECG rate 130/min but pleth pulse 55/min
+v471l,external,0.6916052103042603,SOUND,Lead V shows a clear fast run (215/min)
+v472s,external,0.001180119113996625,QUIET,ECG lead II looks like noise · ECG rate 167/min but pleth pulse 95/min
+v473l,external,0.10685117542743683,DEFER,no single clear signal cue
+v475l,external,0.01016667764633894,QUIET,ECG lead II looks like noise
+v476s,external,0.004083659499883652,QUIET,ECG rate 165/min but pleth pulse 110/min
+v479l,external,0.2737257480621338,SOUND,Lead II shows a clear fast run (170/min) · ECG rate 111/min but arterial pulse 89/min
+v480s,external,0.20789751410484314,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (155/min) · ECG rate 112/min but arterial pulse 87/min
+v481l,external,0.41273796558380127,SOUND,Pleth pulse irregular
+v482s,external,0.009719274006783962,QUIET,The two ECG leads disagree · pulse steady at 82/min on both arterial and pleth waves
+v483l,external,0.7924332618713379,SOUND,Pulse irregular on both arterial and pleth waves
+v489l,external,0.05429362133145332,QUIET,ECG lead II looks like noise · the two ECG leads disagree
+v491l,external,0.09874029457569122,DEFER,no single clear signal cue
+v492s,external,0.10977532714605331,DEFER,ECG rate 112/min but arterial pulse 76/min · pleth pulse strength falling
+v498s,external,0.0026529710739851,QUIET,ECG lead V looks like noise · the two ECG leads disagree · pleth pulse steady at 70/min
+v501l,external,0.12512274086475372,DEFER,Pulse steady at 87/min on both arterial and pleth waves · ECG lead V looks like noise
+v502s,external,0.01557909045368433,QUIET,Pulse steady at 99/min on both arterial and pleth waves · the two ECG leads disagree · ECG lead V looks like noise
+v505l,external,0.007518839091062546,QUIET,no single clear signal cue
+v510s,external,0.002302085282281041,QUIET,Pleth pulse steady at 80/min · ECG lead II looks like noise
+v511l,external,0.004298179876059294,QUIET,Pleth pulse steady at 75/min · the two ECG leads disagree · ECG rate 128/min but pleth pulse 75/min
+v513l,external,0.02554376795887947,QUIET,Pleth pulse steady at 96/min
+v518s,external,0.003416028805077076,QUIET,ECG lead V looks like noise · the two ECG leads disagree · pulse steady at 59/min on both arterial and pleth waves
+v519l,external,0.00457373820245266,QUIET,ECG lead V looks like noise · the two ECG leads disagree · pulse steady at 64/min on both arterial and pleth waves
+v522s,external,0.675515353679657,SOUND,rhythm consistent with VT
+v523l,external,0.6228280663490295,SOUND,rhythm consistent with VT
+v525l,external,0.648433268070221,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (169/min)
+v531l,external,0.06589384377002716,DEFER,The two ECG leads disagree · ECG leads II and V look like noise
+v532s,external,0.4151023030281067,SOUND,Pleth pulse strength falling · pleth pulse irregular
+v533l,external,0.1895761936903,DEFER,no single clear signal cue
+v534s,external,0.000733436900191009,QUIET,Pleth pulse steady at 117/min
+v535l,external,0.03446768596768379,QUIET,Pleth pulse steady at 78/min
+v536s,external,0.011491459794342518,QUIET,Pleth pulse steady at 81/min
+v540s,external,0.04173252731561661,QUIET,ECG leads II and V look like noise
+v541l,external,0.7443611025810242,SOUND,Pleth pulse strength falling · lead V shows a clear fast run (173/min) · pleth pulse irregular
+v542s,external,0.4397299289703369,SOUND,Pulse irregular on both arterial and pleth waves · lead V shows a clear fast run (195/min)
+v548s,external,0.010664895176887512,QUIET,no single clear signal cue
+v549l,external,0.042604975402355194,QUIET,Pleth pulse steady at 96/min
+v551l,external,0.10407505929470062,DEFER,ECG leads II and V look like noise · the two ECG leads disagree
+v552s,external,0.0030934277456253767,QUIET,Arterial pulse steady at 133/min · ECG lead V looks like noise
+v557l,external,0.004649492911994457,QUIET,Pulse steady at 60/min on both arterial and pleth waves
+v559l,external,0.8609261512756348,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (143/min)
+v564s,external,0.9053473472595215,SOUND,Both leads show a fast run of beats · pulse irregular on both arterial and pleth waves
+v566s,external,0.016212230548262596,QUIET,Pleth pulse steady at 84/min · ECG rate 153/min but pleth pulse 84/min · ECG lead II looks like noise
+v568s,external,0.0019298034021630883,QUIET,Pulse steady at 83/min on both arterial and pleth waves · ECG leads II and III look like noise
+v569l,external,0.019177701324224472,QUIET,Pulse steady at 80/min on both arterial and pleth waves
+v570s,external,0.06431460380554199,DEFER,ECG rate 107/min but pleth pulse 67/min
+v571l,external,0.8821297883987427,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats · lead V shows a clear fast run (176/min)
+v573l,external,0.7252333760261536,SOUND,Pulse irregular on both arterial and pleth waves
+v574s,external,0.08143353462219238,DEFER,Pleth pulse steady at 110/min
+v575l,external,0.01491072028875351,QUIET,Pleth pulse steady at 78/min · ECG lead II looks like noise
+v579l,external,0.7124935388565063,SOUND,Arterial pulse irregular · arterial pulse strength falling
+v581l,external,0.0007931050495244563,QUIET,Pleth pulse steady at 139/min
+v583l,external,0.39210864901542664,SOUND,Pleth pulse strength falling · pleth pulse irregular
+v585l,external,0.01974174566566944,QUIET,Arterial pulse steady at 88/min · ECG leads II and V look like noise
+v590s,external,0.302236944437027,SOUND,Pleth pulse irregular
+v596s,external,0.2895151376724243,SOUND,rhythm consistent with VT
+v597l,external,0.8601847887039185,SOUND,rhythm consistent with VT
+v598s,external,0.5864152908325195,SOUND,rhythm consistent with VT
+v601l,external,0.001459074323065579,QUIET,Pleth pulse steady at 107/min
+v607l,external,0.8383917808532715,SOUND,Arterial pulse irregular · ECG rate 71/min but arterial pulse 114/min
+v609l,external,0.053386397659778595,QUIET,ECG leads II and V look like noise · ECG rate 156/min but pleth pulse 53/min
+v611l,external,0.012590965256094933,QUIET,Arterial pulse steady at 69/min · ECG rate 168/min but arterial pulse 69/min
+v612s,external,0.0003373076324351132,QUIET,Pulse steady at 108/min on both arterial and pleth waves · ECG lead V looks like noise · the two ECG leads disagree
+v615l,external,0.004330428782850504,QUIET,Arterial pulse steady at 82/min
+v616s,external,0.4280976951122284,SOUND,Pleth pulse irregular
+v619l,external,0.3522714078426361,SOUND,Lead I shows a clear fast run (136/min) · lead aVL shows a clear fast run (136/min)
+v620s,external,0.00044754892587661743,QUIET,Pulse steady at 73/min on both arterial and pleth waves
+v621l,external,0.125797837972641,DEFER,ECG rate 84/min but pleth pulse 58/min
+v623l,external,0.019420070573687553,QUIET,Lead V flat or disconnected
+v625l,external,0.8758603930473328,SOUND,Arterial pulse irregular · lead II shows a clear fast run (138/min)
+v626s,external,0.4607647657394409,SOUND,Arterial pulse irregular · ECG rate 107/min but arterial pulse 85/min
+v627l,external,0.015170970931649208,QUIET,ECG lead III looks like noise · ECG rate 62/min but pleth pulse 160/min
+v628s,external,0.8484978079795837,SOUND,Both leads show a fast run of beats
+v629l,external,0.8180035948753357,SOUND,Arterial pulse irregular
+v630s,external,0.9341492652893066,SOUND,Lead II shows a clear fast run (135/min) · pleth pulse strength falling · pleth pulse irregular
+v632s,external,0.8984711170196533,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (182/min) · lead II shows a clear fast run (172/min)
+v633l,external,0.007778703700751066,QUIET,The two ECG leads disagree · ECG rate 123/min but pleth pulse 58/min
+v634s,external,0.02066768892109394,QUIET,ECG rate 118/min but pleth pulse 89/min
+v635l,external,0.8542908430099487,SOUND,Pleth pulse strength falling
+v636s,external,0.5477655529975891,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (179/min)
+v638s,external,0.6306189298629761,SOUND,Pleth pulse irregular · lead II shows a clear fast run (148/min) · lead V shows a clear fast run (146/min)
+v640s,external,0.03919711709022522,QUIET,Pleth pulse steady at 104/min · ECG leads II and V look like noise
+v641l,external,0.0009831003844738007,QUIET,Pleth pulse steady at 120/min
+v643l,external,0.010798830538988113,QUIET,Pleth pulse steady at 75/min · ECG rate 103/min but pleth pulse 75/min
+v644s,external,0.26014113426208496,SOUND,Pleth pulse steady at 70/min
+v646s,external,0.8802667856216431,SOUND,Both leads show a fast run of beats · arterial pulse irregular · lead V shows a clear fast run (168/min)
+v647l,external,0.4496872127056122,SOUND,Pleth pulse irregular · lead V shows a clear fast run (153/min)
+v648s,external,0.6538177132606506,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats · pleth pulse strength falling
+v649l,external,0.0001467199035687372,QUIET,ECG lead II looks like noise · the two ECG leads disagree · ECG rate 203/min but pleth pulse 97/min
+v652s,external,0.66495680809021,SOUND,Pleth pulse irregular
+v655l,external,0.11010432243347168,DEFER,Pleth pulse steady at 66/min
+v658s,external,0.6054132580757141,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (189/min) · lead II shows a clear fast run (188/min)
+v660s,external,0.043362051248550415,QUIET,Arterial pulse steady at 88/min · ECG rate 174/min but arterial pulse 88/min
+v663l,external,0.039921436458826065,QUIET,Arterial pulse steady at 86/min
+v666s,external,0.02524375729262829,QUIET,Pleth pulse steady at 63/min
+v671l,external,0.06136956065893173,DEFER,Pleth pulse steady at 70/min
+v674s,external,0.007120889145880938,QUIET,Arterial pulse steady at 98/min · ECG lead II looks like noise
+v676s,external,0.008627701550722122,QUIET,ECG lead MCL looks like noise
+v682s,external,0.130614772439003,DEFER,no single clear signal cue
+v686s,external,0.20028014481067657,SOUND,Lead II shows a clear fast run (155/min) · pleth pulse irregular · lead V shows a clear fast run (157/min)
+v687l,external,0.055338725447654724,QUIET,Pleth pulse steady at 81/min · ECG rate 136/min but pleth pulse 81/min
+v692s,external,0.10334929078817368,DEFER,ECG rate 88/min but pleth pulse 41/min
+v696s,external,0.881312370300293,SOUND,Pleth pulse irregular
+v701l,external,0.262994647026062,SOUND,rhythm consistent with VT
+v704s,external,0.044276025146245956,QUIET,Pleth pulse steady at 74/min
+v710s,external,0.18512529134750366,DEFER,ECG rate 123/min but pleth pulse 62/min · pleth pulse strength falling
+v711l,external,0.0012397528626024723,QUIET,Pleth pulse steady at 67/min · ECG rate 143/min but pleth pulse 67/min
+v713l,external,0.24056501686573029,SOUND,rhythm consistent with VT
+v714s,external,0.933235764503479,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (166/min) · lead V shows a clear fast run (163/min)
+v718s,external,0.7707531452178955,SOUND,Both leads show a fast run of beats
+v720s,external,0.012013732455670834,QUIET,Pulse steady at 119/min on both arterial and pleth waves · ECG lead V looks like noise
+v721l,external,0.047140080481767654,QUIET,ECG leads II and V look like noise
+v724s,external,0.5462291836738586,SOUND,Lead II shows a clear fast run (149/min)
+v725l,external,0.06529933959245682,DEFER,ECG rate 104/min but pleth pulse 81/min
+v726s,external,0.30574819445610046,SOUND,Pulse irregular on both arterial and pleth waves · both leads show a fast run of beats · lead II shows a clear fast run (180/min)
+v727l,external,0.027800705283880234,QUIET,Pulse steady at 70/min on both arterial and pleth waves · ECG leads II and V look like noise
+v728s,external,0.5750085115432739,SOUND,Lead II shows a clear fast run (137/min) · pleth pulse strength falling
+v729l,external,0.3395494818687439,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (201/min) · lead II shows a clear fast run (150/min)
+v732s,external,0.04100847616791725,QUIET,Pleth pulse steady at 85/min
+v733l,external,0.24451901018619537,SOUND,Pleth pulse strength falling
+v736s,external,0.012214424088597298,QUIET,ECG rate 90/min but pleth pulse 52/min
+v738s,external,0.0007473731529898942,QUIET,Pleth pulse steady at 53/min
+v743l,external,0.08550316095352173,DEFER,Arterial pulse steady at 91/min
+v748s,external,0.15108253061771393,DEFER,Pleth pulse strength falling
+v749l,external,0.3148666024208069,SOUND,Arterial pulse irregular
+v756s,external,0.10631787776947021,DEFER,no single clear signal cue
+v758s,external,0.8505994081497192,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (215/min) · pleth pulse irregular
+v759l,external,0.6227571368217468,SOUND,Lead II shows a clear fast run (133/min)
+v761l,external,0.8255317807197571,SOUND,rhythm consistent with VT
+v763l,external,0.07162049412727356,DEFER,ECG rate 122/min but pleth pulse 47/min
+v765l,external,0.13429869711399078,DEFER,no single clear signal cue
+v766s,external,0.04997328296303749,QUIET,The two ECG leads disagree · ECG lead V looks like noise
+v767l,external,0.0038020117208361626,QUIET,ECG rate 171/min but pleth pulse 103/min
+v769l,external,0.9070644974708557,SOUND,Pleth pulse strength falling · lead II shows a clear fast run (139/min) · pleth pulse irregular
+v770s,external,0.16153141856193542,DEFER,no single clear signal cue
+v772s,external,0.5618984699249268,SOUND,Lead II shows a clear fast run (137/min) · ECG rate 90/min but arterial pulse 69/min · lead MCL shows a clear fast run (139/min)
+v773l,external,0.39888420701026917,SOUND,Both leads show a fast run of beats
+v774s,external,0.2387489527463913,SOUND,Lead V flat or disconnected · pleth pulse irregular · lead II flat or disconnected
+v775l,external,0.09447168558835983,DEFER,ECG leads II and V look like noise · ECG rate 132/min but pleth pulse 60/min
+v779l,external,0.5330657362937927,SOUND,Arterial pulse steady at 96/min
+v781l,external,0.0948091447353363,DEFER,no single clear signal cue
+v782s,external,0.04704143851995468,QUIET,The two ECG leads disagree · ECG rate 94/min but pleth pulse 62/min
+v783l,external,0.6655668616294861,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (153/min) · pleth pulse strength falling
+v784s,external,0.03191988915205002,QUIET,Pleth pulse steady at 62/min
+v788s,external,0.8775550127029419,SOUND,Pleth pulse irregular · lead V shows a clear fast run (148/min)
+v791l,external,0.055294644087553024,QUIET,ECG leads II and V look like noise · ECG rate 150/min but pleth pulse 70/min
+v793l,external,0.3990113139152527,SOUND,Lead V shows a clear fast run (137/min) · arterial pulse strength falling
+v795l,external,0.048864979296922684,QUIET,Arterial pulse steady at 85/min · ECG lead II looks like noise
+v797l,external,0.6802687644958496,SOUND,Arterial pulse irregular
+v803l,external,0.7452647686004639,SOUND,Both leads show a fast run of beats · pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (153/min)
+v804s,external,0.062465596944093704,DEFER,no single clear signal cue
+v805l,external,0.9056578874588013,SOUND,Pleth pulse irregular
+v806s,external,0.4024127721786499,SOUND,Pleth pulse irregular · pleth pulse strength falling · lead II shows a clear fast run (192/min)
+v808s,external,0.0014494466595351696,QUIET,Arterial pulse steady at 76/min
+v809l,external,0.0014844692777842283,QUIET,Pleth pulse steady at 67/min
+v811l,external,0.016097912564873695,QUIET,Arterial pulse steady at 76/min
+v813l,external,0.7511510252952576,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (149/min) · arterial pulse irregular
+v814s,external,0.08423460274934769,DEFER,ECG rate 77/min but pleth pulse 102/min
+v815l,external,0.8119667768478394,SOUND,Pleth pulse strength falling · lead II shows a clear fast run (141/min) · pleth pulse irregular
+v818s,external,0.5910283327102661,SOUND,Both leads show a fast run of beats · lead II shows a clear fast run (163/min) · lead V shows a clear fast run (166/min)
+v823l,external,0.9152494668960571,SOUND,rhythm consistent with VT
+v826s,external,0.21257875859737396,SOUND,Pulse irregular on both arterial and pleth waves · lead II shows a clear fast run (189/min)
+v827l,external,0.3300802707672119,SOUND,Arterial pulse irregular
+v828s,external,0.8590869903564453,SOUND,Pleth pulse irregular
+v830s,external,0.4083022475242615,SOUND,ECG rate 181/min but arterial pulse 118/min
+v831l,external,0.37475916743278503,SOUND,Lead II shows a clear fast run (145/min) · pulse irregular on both arterial and pleth waves · lead V shows a clear fast run (147/min)
+v833l,external,0.0027997205033898354,QUIET,Pulse steady at 69/min on both arterial and pleth waves
+v834s,external,0.39715126156806946,SOUND,Lead II shows a clear fast run (140/min) · pleth pulse irregular · pleth pulse strength falling
+v836s,external,0.6450999975204468,SOUND,Both leads show a fast run of beats · lead V shows a clear fast run (160/min) · ECG rate 150/min but arterial pulse 123/min
+v837l,external,0.7736044526100159,SOUND,Both leads show a fast run of beats · arterial pulse irregular · lead V shows a clear fast run (186/min)
+v842s,external,0.668694794178009,SOUND,Lead II shows a clear fast run (150/min)
+v843l,external,0.0759148970246315,DEFER,Pleth pulse steady at 71/min
+v844s,external,0.5105949640274048,SOUND,Arterial pulse irregular · lead II shows a clear fast run (138/min) · arterial pulse strength falling
+v845l,external,0.158603236079216,DEFER,no single clear signal cue
+v846s,external,0.021099314093589783,QUIET,ECG rate 77/min but pleth pulse 156/min
+v848s,external,0.002835238119587302,QUIET,Pleth pulse steady at 119/min

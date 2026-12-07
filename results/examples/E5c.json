@@ -1,0 +1,20 @@
+{
+  "id": "E5c",
+  "story": "A new hospital",
+  "record": "v159l",
+  "event": "v159l",
+  "dataset": "PhysioNet/CinC 2015",
+  "label": "true",
+  "p_true": 0.0528,
+  "decision": "QUIET",
+  "reason": "Pleth pulse steady at 98/min",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": null,
+  "card_png": "results/figures/png/fig_examples_E5c.png",
+  "card_clean_png": "results/figures/png/fig_examples_E5c_clean.png",
+  "quick": false
+}

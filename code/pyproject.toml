@@ -1,0 +1,36 @@
+[project]
+name = "alarmtriage"
+version = "0.1.0"
+description = "Certified, explainable triage of false ICU ventricular-tachycardia alarms (VTaC + PhysioNet/CinC 2015)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch",
+    "numpy",
+    "scipy",
+    "pandas",
+    "scikit-learn",
+    "lightgbm",
+    "shap",
+    "captum",
+    "matplotlib",
+    "pyarrow",
+    "tqdm",
+    "requests",
+    "wfdb",
+    "jupyter",
+    "ipykernel",
+    "pytest",
+]
+
+[project.optional-dependencies]
+stretch = ["anthropic"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["alarmtriage"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

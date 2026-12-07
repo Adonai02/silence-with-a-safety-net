@@ -1,0 +1,20 @@
+{
+  "id": "E1",
+  "story": "3 a.m., Bed 7",
+  "record": "996dc7",
+  "event": "996dc7_0151",
+  "dataset": "VTaC",
+  "label": "false",
+  "p_true": 0.0039,
+  "decision": "QUIET",
+  "reason": "ECG leads II and V look like noise \u00b7 pulse steady at 62/min on both arterial and pleth waves",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": null,
+  "card_png": "results/figures/png/fig_examples_E1.png",
+  "card_clean_png": "results/figures/png/fig_examples_E1_clean.png",
+  "quick": false
+}

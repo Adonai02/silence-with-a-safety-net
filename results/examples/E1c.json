@@ -1,0 +1,20 @@
+{
+  "id": "E1c",
+  "story": "3 a.m., Bed 7",
+  "record": "8af63e",
+  "event": "8af63e_0202",
+  "dataset": "VTaC",
+  "label": "false",
+  "p_true": 0.0047,
+  "decision": "QUIET",
+  "reason": "Arterial pulse steady at 95/min \u00b7 ECG leads II and V look like noise",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": null,
+  "card_png": "results/figures/png/fig_examples_E1c.png",
+  "card_clean_png": "results/figures/png/fig_examples_E1c_clean.png",
+  "quick": false
+}

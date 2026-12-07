@@ -1,0 +1,20 @@
+{
+  "id": "E1b",
+  "story": "3 a.m., Bed 7",
+  "record": "10edeb",
+  "event": "10edeb_0015",
+  "dataset": "VTaC",
+  "label": "false",
+  "p_true": 0.0035,
+  "decision": "QUIET",
+  "reason": "Arterial pulse steady at 57/min",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": null,
+  "card_png": "results/figures/png/fig_examples_E1b.png",
+  "card_clean_png": "results/figures/png/fig_examples_E1b_clean.png",
+  "quick": false
+}

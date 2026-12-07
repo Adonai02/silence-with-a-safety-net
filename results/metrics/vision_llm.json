@@ -1,0 +1,171 @@
+{
+  "model": "qwen3.6:35b-mlx",
+  "model_name": "Qwen3.6 35B-A3B",
+  "n_params_text": "35B (3B active)",
+  "model_digest": "4a5e082f2bd34ad799f0924d3ab5af135cf2445a17a42f34b1dfa706aa81f1cb",
+  "runtime": "Ollama (local)",
+  "prompt_sha": "43017b1c0b37c11a",
+  "think": false,
+  "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192
+  },
+  "image": "1600x900 px, 10-s pre-alarm window (X10raw), 4 rows, ECG-paper grid",
+  "zero_shot": true,
+  "n_events": 482,
+  "n_missing": 0,
+  "n_invalid": 0,
+  "auc": 0.6546070030678091,
+  "auc_ci": [
+    0.6078586330551257,
+    0.7016437603123441
+  ],
+  "auc_note": "478 of 482 replies (99%) state confidence 0.95 (others: 1 \u00d74), so p(real VT) is essentially two-valued and this AUC (0.655) is close to (TPR+TNR)/2 = 0.652, the balanced accuracy at the verdict. It is not a ranking measure comparable to M2's AUC; compare the Challenge Score at the verdict instead.",
+  "balanced_accuracy": 0.6519834973024436,
+  "score": 46.02739726027397,
+  "tpr": 0.5474452554744526,
+  "tnr": 0.7565217391304347,
+  "ppv": 0.4716981132075472,
+  "tp": 75,
+  "tn": 261,
+  "fp": 84,
+  "fn": 62,
+  "n_said_true_vt": 159,
+  "confidence_values": {
+    "0.95": 478,
+    "1": 4
+  },
+  "confidence_mode": 0.95,
+  "confidence_mode_share": 0.991701244813278,
+  "n_distinct_confidence": 2,
+  "kappa": 0.24188099876673408,
+  "agreement": 0.6348547717842323,
+  "m2": {
+    "model": "fcn_sqi",
+    "seed": 0,
+    "t_star": 0.19102171063423157,
+    "auc": 0.9462181318100075,
+    "score": 80.56680161943319,
+    "tpr": 0.9781021897810219,
+    "tnr": 0.7652173913043478
+  },
+  "vs_tiers": {
+    "QUIET_false": {
+      "n": 180,
+      "vision_says_true_vt": 35
+    },
+    "QUIET_true": {
+      "n": 1,
+      "vision_says_true_vt": 0
+    },
+    "DEFER_false": {
+      "n": 84,
+      "vision_says_true_vt": 24
+    },
+    "DEFER_true": {
+      "n": 2,
+      "vision_says_true_vt": 1
+    },
+    "SOUND_false": {
+      "n": 81,
+      "vision_says_true_vt": 25
+    },
+    "SOUND_true": {
+      "n": 134,
+      "vision_says_true_vt": 74
+    }
+  },
+  "latency": {
+    "vision_median_s": 6.870459079742432,
+    "vision_p90_s": 7.309369373321533,
+    "vision_total_h": 0.9371749789184994,
+    "fcn_sqi": {
+      "median_s": 0.6078385420005361,
+      "p90_s": 0.6310205295012565,
+      "n": 100,
+      "note": "unoptimized Python on the laptop CPU; includes the 53 signal-quality features"
+    },
+    "note": "vision: wall time of the local Ollama call on the GPU (MLX), strip rendering excluded; M2: CPU, signal-quality features + network + calibration + tier"
+  },
+  "deviation": "Pre-registered (plan/README.md H4, plan/code/PLAN.md \u00a711) with a Claude vision model, a 50-alarm pilot and a $20 cap; run instead with a local open model (Qwen3.6 35B-A3B, 4-bit nvfp4) by the user's choice: $0, no waveform leaves the laptop. The result speaks for this one configuration: zero-shot, one prompt, thinking off, temperature 0.",
+  "cost_usd": 0.0,
+  "cost_note": "open weights run locally (Ollama on the project laptop); no API cost",
+  "quotes": [
+    {
+      "id": "E1",
+      "prespecified_e6": true,
+      "story": "3 a.m., Bed 7",
+      "event": "996dc7_0151",
+      "dataset": "VTaC",
+      "label": "false",
+      "model_decision": "QUIET",
+      "model_p_true": 0.0039,
+      "model_reason": "ECG leads II and V look like noise \u00b7 pulse steady at 62/min on both arterial and pleth waves",
+      "vision_verdict": "false_alarm",
+      "vision_confidence": 0.95,
+      "vision_evidence": "The ECG II and V leads show significant baseline wander and artifact that mimic the wide QRS complexes of VT, but the ABP and PPG waveforms remain regular and stable throughout the entire strip, confirming the patient is in a stable rhythm.",
+      "strip_png": "results/figures/png/fig_vision_strip_E1.png"
+    },
+    {
+      "id": "E2",
+      "prespecified_e6": true,
+      "story": "Bed 9",
+      "event": "8f7c53_0553",
+      "dataset": "VTaC",
+      "label": "true",
+      "model_decision": "SOUND",
+      "model_p_true": 0.874,
+      "model_reason": "Pleth pulse strength falling \u00b7 lead V shows a clear fast run (169/min) \u00b7 pleth pulse irregular",
+      "vision_verdict": "true_vt",
+      "vision_confidence": 0.95,
+      "vision_evidence": "The rhythm is monomorphic with wide QRS complexes and no visible P-waves, consistent with ventricular tachycardia. The plethysmograph (PPG) waveform becomes significantly dampened and irregular starting at the same time as the arrhythmia, indicating a loss of effective cardiac output.",
+      "strip_png": "results/figures/png/fig_vision_strip_E2.png"
+    },
+    {
+      "id": "E3",
+      "prespecified_e6": false,
+      "story": "Bed 4, the gray zone",
+      "event": "888e8a_0127",
+      "dataset": "VTaC",
+      "label": "true",
+      "model_decision": "DEFER",
+      "model_p_true": 0.1258,
+      "model_reason": "Pleth pulse steady at 101/min",
+      "vision_verdict": "false_alarm",
+      "vision_confidence": 0.95,
+      "vision_evidence": "The ECG traces show significant baseline wander and artifact that mimic the wide QRS complexes of VT, but the PPG (plethysmograph) trace shows a regular sinus rhythm with consistent pulse pressure, confirming the patient is not in ventricular tachycardia.",
+      "strip_png": "results/figures/png/fig_vision_strip_E3.png"
+    },
+    {
+      "id": "E4",
+      "prespecified_e6": false,
+      "story": "Bed 12, the one that got away",
+      "event": "80742f_2076",
+      "dataset": "VTaC",
+      "label": "true",
+      "model_decision": "QUIET",
+      "model_p_true": 0.0011,
+      "model_reason": "ECG lead II looks like noise \u00b7 ECG rate 161/min but pulse 65/min on both arterial and pleth waves",
+      "vision_verdict": "false_alarm",
+      "vision_confidence": 0.95,
+      "vision_evidence": "The ECG leads show extreme baseline wander and high-frequency noise with no discernible QRS complexes, while the ABP and PPG waveforms demonstrate a stable, regular sinus rhythm, indicating the electrical signal is artifact rather than true ventricular tachycardia.",
+      "strip_png": "results/figures/png/fig_vision_strip_E4.png"
+    },
+    {
+      "id": "E5",
+      "prespecified_e6": false,
+      "story": "A new hospital",
+      "event": "v534s",
+      "dataset": "PhysioNet/CinC 2015",
+      "label": "true",
+      "model_decision": "QUIET",
+      "model_p_true": 0.0007,
+      "model_reason": "Pleth pulse steady at 117/min",
+      "vision_verdict": "true_vt",
+      "vision_confidence": 0.95,
+      "vision_evidence": "The rhythm is extremely rapid (approx 230 bpm) and monomorphic with wide QRS complexes, characteristic of ventricular tachycardia. Crucially, the PPG waveform tracks every single electrical spike, confirming that this is a real, high-frequency cardiac rhythm rather than artifact or noise.",
+      "strip_png": "results/figures/png/fig_vision_strip_E5.png"
+    }
+  ]
+}

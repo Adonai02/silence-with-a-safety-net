@@ -1,0 +1,20 @@
+{
+  "id": "E2",
+  "story": "Bed 9",
+  "record": "8f7c53",
+  "event": "8f7c53_0553",
+  "dataset": "VTaC",
+  "label": "true",
+  "p_true": 0.874,
+  "decision": "SOUND",
+  "reason": "Pleth pulse strength falling \u00b7 lead V shows a clear fast run (169/min) \u00b7 pleth pulse irregular",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": null,
+  "card_png": "results/figures/png/fig_examples_E2.png",
+  "card_clean_png": "results/figures/png/fig_examples_E2_clean.png",
+  "quick": false
+}

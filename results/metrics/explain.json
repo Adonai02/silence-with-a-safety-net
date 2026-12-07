@@ -1,0 +1,33 @@
+{
+  "net_model": "fcn_sqi",
+  "net_seed": 0,
+  "alpha_used": 0.05,
+  "deletion_drop_top10": 1.4221640825271606,
+  "deletion_drop_random10": 0.8877590421015296,
+  "deletion_wilcoxon_p": 1.2161989298484002e-29,
+  "deletion_frac_top_gt_random": 0.7033195020746889,
+  "pulse_attr_share_quieted_false": 0.1957707703113556,
+  "pulse_attr_share_sounded_true": 0.1793503612279892,
+  "n_quieted_false": 180,
+  "n_sounded_true": 134,
+  "channel_share_quieted_false": [
+    0.4803958535194397,
+    0.32383349537849426,
+    0.06240721791982651,
+    0.1333635300397873
+  ],
+  "channel_share_sounded_true": [
+    0.44804513454437256,
+    0.3726046085357666,
+    0.05579367280006409,
+    0.12355668097734451
+  ],
+  "channels": [
+    "ecg1",
+    "ecg2",
+    "abp",
+    "ppg"
+  ],
+  "pulse_attr_share_quieted_false_pulse_present": 0.20022010803222656,
+  "pulse_attr_share_sounded_true_pulse_present": 0.203669011592865
+}

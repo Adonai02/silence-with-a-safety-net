@@ -1,0 +1,20 @@
+{
+  "id": "E3",
+  "story": "Bed 4, the gray zone",
+  "record": "888e8a",
+  "event": "888e8a_0127",
+  "dataset": "VTaC",
+  "label": "true",
+  "p_true": 0.1258,
+  "decision": "DEFER",
+  "reason": "Pleth pulse steady at 101/min",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": null,
+  "card_png": "results/figures/png/fig_examples_E3.png",
+  "card_clean_png": "results/figures/png/fig_examples_E3_clean.png",
+  "quick": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "E2b",
+  "story": "Bed 9",
+  "record": "a11da1",
+  "event": "a11da1_7379",
+  "dataset": "VTaC",
+  "label": "true",
+  "p_true": 0.9214,
+  "decision": "SOUND",
+  "reason": "Both leads show a fast run of beats \u00b7 pleth pulse irregular",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": null,
+  "card_png": "results/figures/png/fig_examples_E2b.png",
+  "card_clean_png": "results/figures/png/fig_examples_E2b_clean.png",
+  "quick": false
+}

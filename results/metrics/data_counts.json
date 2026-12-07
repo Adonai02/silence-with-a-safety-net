@@ -1,0 +1,34 @@
+{
+  "vtac": {
+    "n_events": 5037,
+    "n_records": 2260,
+    "split": {
+      "train": 4060,
+      "val": 495,
+      "test": 482
+    },
+    "n_true": 1441,
+    "n_true_by_split": {
+      "test": 137,
+      "train": 1163,
+      "val": 141
+    },
+    "records_in_multiple_splits": 0,
+    "channel_presence": {
+      "ecg1": 1.0,
+      "ecg2": 0.9769999980926514,
+      "abp": 0.3630000054836273,
+      "ppg": 0.9240000247955322
+    }
+  },
+  "cinc15_vt": {
+    "n": 341,
+    "n_true": 89,
+    "channel_presence": {
+      "ecg1": 0.9940000176429749,
+      "ecg2": 0.9940000176429749,
+      "abp": 0.5040000081062317,
+      "ppg": 0.8330000042915344
+    }
+  }
+}

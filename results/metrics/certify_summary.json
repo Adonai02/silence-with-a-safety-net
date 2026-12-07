@@ -1,0 +1,283 @@
+{
+  "model": "fcn_sqi",
+  "representative_seed": 0,
+  "representative_rule": "median_certified",
+  "representative_seed_plan_rule": 1,
+  "seeds_certified_0.05": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "representative_rule_disclosure": "Representative seed 0 was chosen post hoc by the rule 'median test Score among seeds that certify at alpha=0.05' (user decision 2026-11-23). The pre-registered plan rule 'median test Score over all seeds' picks seed 1, which does not certify at alpha=0.05 (it misses by one true alarm), so its story would fall back to alpha=0.10 with no DEFER band. 4/5 seeds certify at alpha=0.05. Headline numbers average over seeds (certified seeds only, and all seeds with uncertified seeds counted as quieting nothing); figures, example cards, the per-100 breakdown, the validity re-splits, the external test and the explanations use seed 0.",
+  "warnings": [
+    "DISCLOSURE: Representative seed 0 was chosen post hoc by the rule 'median test Score among seeds that certify at alpha=0.05' (user decision 2026-11-23). The pre-registered plan rule 'median test Score over all seeds' picks seed 1, which does not certify at alpha=0.05 (it misses by one true alarm), so its story would fall back to alpha=0.10 with no DEFER band. 4/5 seeds certify at alpha=0.05. Headline numbers average over seeds (certified seeds only, and all seeds with uncertified seeds counted as quieting nothing); figures, example cards, the per-100 breakdown, the validity re-splits, the external test and the explanations use seed 0."
+  ],
+  "certified": {
+    "0.10": {
+      "certified_seeds": "5/5",
+      "lambda": [
+        0.21648332417011257,
+        0.03423938239318188
+      ],
+      "fa_suppressed": [
+        0.7802898550724637,
+        0.030080756670422266
+      ],
+      "true_silenced": [
+        0.032116788321167884,
+        0.015136088579071328
+      ],
+      "true_silenced_count": [
+        4.4,
+        2.073644135332772
+      ],
+      "realized_risk": [
+        0.015865475693582622,
+        0.004914314282282792,
+        0.038580880188943296
+      ],
+      "defer_rate": [
+        0.004149377593360996,
+        0.009278290363069666
+      ],
+      "alarm_reduction": [
+        0.5717842323651452,
+        0.022990697389535394
+      ],
+      "n_seeds_defer_band_empty": 3,
+      "all_seeds": {
+        "fa_suppressed": [
+          0.7802898550724637,
+          0.030080756670422266
+        ],
+        "true_silenced": [
+          0.032116788321167884,
+          0.015136088579071328
+        ],
+        "true_silenced_count": [
+          4.4,
+          2.073644135332772
+        ],
+        "defer_rate": [
+          0.004149377593360996,
+          0.009278290363069666
+        ],
+        "alarm_reduction": [
+          0.5717842323651452,
+          0.022990697389535394
+        ]
+      },
+      "note": "mean/sd over certified seeds only; all_seeds = mean/sd over every seed with uncertified seeds counted as quieting nothing; realized_risk = [mean point, mean CP lo, mean CP hi]"
+    },
+    "0.05": {
+      "certified_seeds": "4/5",
+      "lambda": [
+        0.045510321250185386,
+        0.016474636422765736
+      ],
+      "fa_suppressed": [
+        0.46811594202898554,
+        0.10290195272324092
+      ],
+      "true_silenced": [
+        0.0072992700729927005,
+        0.0
+      ],
+      "true_silenced_count": [
+        1.0,
+        0.0
+      ],
+      "realized_risk": [
+        0.006437352433644961,
+        0.00016296564658651252,
+        0.03531522550074645
+      ],
+      "defer_rate": [
+        0.23132780082987553,
+        0.07287052139461217
+      ],
+      "alarm_reduction": [
+        0.5684647302904564,
+        0.02977738608798203
+      ],
+      "n_seeds_defer_band_empty": 0,
+      "all_seeds": {
+        "fa_suppressed": [
+          0.37449275362318846,
+          0.2275260774988858
+        ],
+        "true_silenced": [
+          0.00583941605839416,
+          0.0032643328138683056
+        ],
+        "true_silenced_count": [
+          0.8,
+          0.44721359549995804
+        ],
+        "defer_rate": [
+          0.29377593360995846,
+          0.15323652014071693
+        ],
+        "alarm_reduction": [
+          0.5634854771784232,
+          0.02808886522170344
+        ]
+      },
+      "note": "mean/sd over certified seeds only; all_seeds = mean/sd over every seed with uncertified seeds counted as quieting nothing; realized_risk = [mean point, mean CP lo, mean CP hi]"
+    },
+    "0.02": {
+      "certified_seeds": "0/5",
+      "lambda": [
+        null,
+        null
+      ],
+      "fa_suppressed": [
+        null,
+        null
+      ],
+      "true_silenced": [
+        null,
+        null
+      ],
+      "true_silenced_count": [
+        null,
+        null
+      ],
+      "realized_risk": [
+        null,
+        null,
+        null
+      ],
+      "defer_rate": [
+        null,
+        null
+      ],
+      "alarm_reduction": [
+        null,
+        null
+      ],
+      "n_seeds_defer_band_empty": 0,
+      "all_seeds": {
+        "fa_suppressed": [
+          0.0,
+          0.0
+        ],
+        "true_silenced": [
+          0.0,
+          0.0
+        ],
+        "true_silenced_count": [
+          0.0,
+          0.0
+        ],
+        "defer_rate": [
+          0.5634854771784232,
+          0.02808886522170344
+        ],
+        "alarm_reduction": [
+          0.5634854771784232,
+          0.02808886522170344
+        ]
+      },
+      "note": "mean/sd over certified seeds only; all_seeds = mean/sd over every seed with uncertified seeds counted as quieting nothing; realized_risk = [mean point, mean CP lo, mean CP hi]"
+    },
+    "0.01": {
+      "certified_seeds": "0/5",
+      "lambda": [
+        null,
+        null
+      ],
+      "fa_suppressed": [
+        null,
+        null
+      ],
+      "true_silenced": [
+        null,
+        null
+      ],
+      "true_silenced_count": [
+        null,
+        null
+      ],
+      "realized_risk": [
+        null,
+        null,
+        null
+      ],
+      "defer_rate": [
+        null,
+        null
+      ],
+      "alarm_reduction": [
+        null,
+        null
+      ],
+      "n_seeds_defer_band_empty": 0,
+      "all_seeds": {
+        "fa_suppressed": [
+          0.0,
+          0.0
+        ],
+        "true_silenced": [
+          0.0,
+          0.0
+        ],
+        "true_silenced_count": [
+          0.0,
+          0.0
+        ],
+        "defer_rate": [
+          0.5634854771784232,
+          0.02808886522170344
+        ],
+        "alarm_reduction": [
+          0.5634854771784232,
+          0.02808886522170344
+        ]
+      },
+      "note": "mean/sd over certified seeds only; all_seeds = mean/sd over every seed with uncertified seeds counted as quieting nothing; realized_risk = [mean point, mean CP lo, mean CP hi]"
+    }
+  },
+  "validity": {
+    "0.10": {
+      "alpha": 0.1,
+      "n_splits": 200,
+      "n_certified": 200,
+      "violation_rate": 0.005,
+      "violation_rate_given_certified": 0.005,
+      "fa_suppressed_mean": 0.8387636813025829
+    },
+    "0.05": {
+      "alpha": 0.05,
+      "n_splits": 200,
+      "n_certified": 131,
+      "violation_rate": 0.005,
+      "violation_rate_given_certified": 0.007633587786259542,
+      "fa_suppressed_mean": 0.42593383989592853
+    },
+    "0.02": {
+      "alpha": 0.02,
+      "n_splits": 200,
+      "n_certified": 0,
+      "violation_rate": 0.0,
+      "violation_rate_given_certified": null,
+      "fa_suppressed_mean": 0.0
+    }
+  },
+  "samplesize": {
+    "model": "fcn_sqi",
+    "0.10": {
+      "n_needed_for_80pct_certified": 400,
+      "max_n_tested": 4555
+    },
+    "0.05": {
+      "n_needed_for_80pct_certified": 1600,
+      "max_n_tested": 4555
+    },
+    "0.02": {
+      "n_needed_for_80pct_certified": null,
+      "max_n_tested": 4555
+    }
+  }
+}

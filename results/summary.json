@@ -1,0 +1,1137 @@
+{
+  "version": "v2",
+  "frozen_at": "2026-11-24T00:33:02",
+  "data": {
+    "vtac": {
+      "n_train": 4060,
+      "n_val": 495,
+      "n_test": 482,
+      "n_test_true": 137,
+      "n_events": 5037,
+      "n_true": 1441,
+      "n_records": 2260,
+      "pct_false": 0.7139170140956919
+    },
+    "cinc15_vt": {
+      "n": 341,
+      "n_true": 89
+    }
+  },
+  "models": {
+    "monitor_as_is": {
+      "tpr": 1.0,
+      "tnr": 0.0,
+      "score": 28.42323651452282
+    },
+    "gbm_sqi": {
+      "auc": [
+        0.9328636411721147,
+        0.0021695987982620238
+      ],
+      "score": [
+        75.39014262042657,
+        1.744751785924041
+      ],
+      "tpr": [
+        0.9182481751824817,
+        0.016644896716775718
+      ],
+      "tnr": [
+        0.7866666666666666,
+        0.043891753580213064
+      ],
+      "ppv": [
+        0.634008760129766,
+        0.04570724879842097
+      ],
+      "n_params": 0,
+      "n_seeds": 5
+    },
+    "fcn": {
+      "auc": [
+        0.893210620966889,
+        0.00916020399341898
+      ],
+      "score": [
+        70.12469740763967,
+        3.5973956810376713
+      ],
+      "tpr": [
+        0.9357664233576642,
+        0.021529753582120597
+      ],
+      "tnr": [
+        0.6794202898550725,
+        0.05478950957225518
+      ],
+      "ppv": [
+        0.5392920832854461,
+        0.0378779830492917
+      ],
+      "n_params": 272001,
+      "n_seeds": 5
+    },
+    "fcn_sqi": {
+      "auc": [
+        0.9382122077647308,
+        0.00872400358800872
+      ],
+      "score": [
+        79.60555301070663,
+        1.0544205025374294
+      ],
+      "tpr": [
+        0.9649635036496349,
+        0.015824440429692575
+      ],
+      "tnr": [
+        0.7733333333333333,
+        0.03351556990043422
+      ],
+      "ppv": [
+        0.6300269165738357,
+        0.033288432454531315
+      ],
+      "n_params": 287106,
+      "n_seeds": 5
+    },
+    "vision_llm": {
+      "model": "qwen3.6:35b-mlx",
+      "model_name": "Qwen3.6 35B-A3B",
+      "n_params_text": "35B (3B active)",
+      "model_digest": "4a5e082f2bd34ad799f0924d3ab5af135cf2445a17a42f34b1dfa706aa81f1cb",
+      "runtime": "Ollama (local)",
+      "prompt_sha": "43017b1c0b37c11a",
+      "think": false,
+      "options": {
+        "temperature": 0,
+        "seed": 0,
+        "num_ctx": 8192
+      },
+      "image": "1600x900 px, 10-s pre-alarm window (X10raw), 4 rows, ECG-paper grid",
+      "zero_shot": true,
+      "n_events": 482,
+      "n_missing": 0,
+      "n_invalid": 0,
+      "auc": 0.6546070030678091,
+      "auc_ci": [
+        0.6078586330551257,
+        0.7016437603123441
+      ],
+      "auc_note": "478 of 482 replies (99%) state confidence 0.95 (others: 1 \u00d74), so p(real VT) is essentially two-valued and this AUC (0.655) is close to (TPR+TNR)/2 = 0.652, the balanced accuracy at the verdict. It is not a ranking measure comparable to M2's AUC; compare the Challenge Score at the verdict instead.",
+      "balanced_accuracy": 0.6519834973024436,
+      "score": 46.02739726027397,
+      "tpr": 0.5474452554744526,
+      "tnr": 0.7565217391304347,
+      "ppv": 0.4716981132075472,
+      "tp": 75,
+      "tn": 261,
+      "fp": 84,
+      "fn": 62,
+      "n_said_true_vt": 159,
+      "confidence_values": {
+        "0.95": 478,
+        "1": 4
+      },
+      "confidence_mode": 0.95,
+      "confidence_mode_share": 0.991701244813278,
+      "n_distinct_confidence": 2,
+      "kappa": 0.24188099876673408,
+      "agreement": 0.6348547717842323,
+      "m2": {
+        "model": "fcn_sqi",
+        "seed": 0,
+        "t_star": 0.19102171063423157,
+        "auc": 0.9462181318100075,
+        "score": 80.56680161943319,
+        "tpr": 0.9781021897810219,
+        "tnr": 0.7652173913043478
+      },
+      "vs_tiers": {
+        "QUIET_false": {
+          "n": 180,
+          "vision_says_true_vt": 35
+        },
+        "QUIET_true": {
+          "n": 1,
+          "vision_says_true_vt": 0
+        },
+        "DEFER_false": {
+          "n": 84,
+          "vision_says_true_vt": 24
+        },
+        "DEFER_true": {
+          "n": 2,
+          "vision_says_true_vt": 1
+        },
+        "SOUND_false": {
+          "n": 81,
+          "vision_says_true_vt": 25
+        },
+        "SOUND_true": {
+          "n": 134,
+          "vision_says_true_vt": 74
+        }
+      },
+      "latency": {
+        "vision_median_s": 6.870459079742432,
+        "vision_p90_s": 7.309369373321533,
+        "vision_total_h": 0.9371749789184994,
+        "fcn_sqi": {
+          "median_s": 0.6078385420005361,
+          "p90_s": 0.6310205295012565,
+          "n": 100,
+          "note": "unoptimized Python on the laptop CPU; includes the 53 signal-quality features"
+        },
+        "note": "vision: wall time of the local Ollama call on the GPU (MLX), strip rendering excluded; M2: CPU, signal-quality features + network + calibration + tier"
+      },
+      "deviation": "Pre-registered (plan/README.md H4, plan/code/PLAN.md \u00a711) with a Claude vision model, a 50-alarm pilot and a $20 cap; run instead with a local open model (Qwen3.6 35B-A3B, 4-bit nvfp4) by the user's choice: $0, no waveform leaves the laptop. The result speaks for this one configuration: zero-shot, one prompt, thinking off, temperature 0.",
+      "cost_usd": 0.0,
+      "cost_note": "open weights run locally (Ollama on the project laptop); no API cost",
+      "quotes": [
+        {
+          "id": "E1",
+          "prespecified_e6": true,
+          "story": "3 a.m., Bed 7",
+          "event": "996dc7_0151",
+          "dataset": "VTaC",
+          "label": "false",
+          "model_decision": "QUIET",
+          "model_p_true": 0.0039,
+          "model_reason": "ECG leads II and V look like noise \u00b7 pulse steady at 62/min on both arterial and pleth waves",
+          "vision_verdict": "false_alarm",
+          "vision_confidence": 0.95,
+          "vision_evidence": "The ECG II and V leads show significant baseline wander and artifact that mimic the wide QRS complexes of VT, but the ABP and PPG waveforms remain regular and stable throughout the entire strip, confirming the patient is in a stable rhythm.",
+          "strip_png": "results/figures/png/fig_vision_strip_E1.png"
+        },
+        {
+          "id": "E2",
+          "prespecified_e6": true,
+          "story": "Bed 9",
+          "event": "8f7c53_0553",
+          "dataset": "VTaC",
+          "label": "true",
+          "model_decision": "SOUND",
+          "model_p_true": 0.874,
+          "model_reason": "Pleth pulse strength falling \u00b7 lead V shows a clear fast run (169/min) \u00b7 pleth pulse irregular",
+          "vision_verdict": "true_vt",
+          "vision_confidence": 0.95,
+          "vision_evidence": "The rhythm is monomorphic with wide QRS complexes and no visible P-waves, consistent with ventricular tachycardia. The plethysmograph (PPG) waveform becomes significantly dampened and irregular starting at the same time as the arrhythmia, indicating a loss of effective cardiac output.",
+          "strip_png": "results/figures/png/fig_vision_strip_E2.png"
+        },
+        {
+          "id": "E3",
+          "prespecified_e6": false,
+          "story": "Bed 4, the gray zone",
+          "event": "888e8a_0127",
+          "dataset": "VTaC",
+          "label": "true",
+          "model_decision": "DEFER",
+          "model_p_true": 0.1258,
+          "model_reason": "Pleth pulse steady at 101/min",
+          "vision_verdict": "false_alarm",
+          "vision_confidence": 0.95,
+          "vision_evidence": "The ECG traces show significant baseline wander and artifact that mimic the wide QRS complexes of VT, but the PPG (plethysmograph) trace shows a regular sinus rhythm with consistent pulse pressure, confirming the patient is not in ventricular tachycardia.",
+          "strip_png": "results/figures/png/fig_vision_strip_E3.png"
+        },
+        {
+          "id": "E4",
+          "prespecified_e6": false,
+          "story": "Bed 12, the one that got away",
+          "event": "80742f_2076",
+          "dataset": "VTaC",
+          "label": "true",
+          "model_decision": "QUIET",
+          "model_p_true": 0.0011,
+          "model_reason": "ECG lead II looks like noise \u00b7 ECG rate 161/min but pulse 65/min on both arterial and pleth waves",
+          "vision_verdict": "false_alarm",
+          "vision_confidence": 0.95,
+          "vision_evidence": "The ECG leads show extreme baseline wander and high-frequency noise with no discernible QRS complexes, while the ABP and PPG waveforms demonstrate a stable, regular sinus rhythm, indicating the electrical signal is artifact rather than true ventricular tachycardia.",
+          "strip_png": "results/figures/png/fig_vision_strip_E4.png"
+        },
+        {
+          "id": "E5",
+          "prespecified_e6": false,
+          "story": "A new hospital",
+          "event": "v534s",
+          "dataset": "PhysioNet/CinC 2015",
+          "label": "true",
+          "model_decision": "QUIET",
+          "model_p_true": 0.0007,
+          "model_reason": "Pleth pulse steady at 117/min",
+          "vision_verdict": "true_vt",
+          "vision_confidence": 0.95,
+          "vision_evidence": "The rhythm is extremely rapid (approx 230 bpm) and monomorphic with wide QRS complexes, characteristic of ventricular tachycardia. Crucially, the PPG waveform tracks every single electrical spike, confirming that this is a real, high-frequency cardiac rhythm rather than artifact or noise.",
+          "strip_png": "results/figures/png/fig_vision_strip_E5.png"
+        }
+      ]
+    }
+  },
+  "best_model": "fcn_sqi",
+  "representative_seed": 0,
+  "representative_rule": "median_certified",
+  "seeds_certified_0.05": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "representative_seed_plan_rule": 1,
+  "representative_rule_disclosure": "Representative seed 0 was chosen post hoc by the rule 'median test Score among seeds that certify at alpha=0.05' (user decision 2026-11-23). The pre-registered plan rule 'median test Score over all seeds' picks seed 1, which does not certify at alpha=0.05 (it misses by one true alarm), so its story would fall back to alpha=0.10 with no DEFER band. 4/5 seeds certify at alpha=0.05. Headline numbers average over seeds (certified seeds only, and all seeds with uncertified seeds counted as quieting nothing); figures, example cards, the per-100 breakdown, the validity re-splits, the external test and the explanations use seed 0.",
+  "certified": {
+    "0.10": {
+      "certified_seeds": "5/5",
+      "lambda": [
+        0.21648332417011257,
+        0.03423938239318188
+      ],
+      "fa_suppressed": [
+        0.7802898550724637,
+        0.030080756670422266
+      ],
+      "true_silenced": [
+        0.032116788321167884,
+        0.015136088579071328
+      ],
+      "true_silenced_count": [
+        4.4,
+        2.073644135332772
+      ],
+      "realized_risk": [
+        0.015865475693582622,
+        0.004914314282282792,
+        0.038580880188943296
+      ],
+      "defer_rate": [
+        0.004149377593360996,
+        0.009278290363069666
+      ],
+      "alarm_reduction": [
+        0.5717842323651452,
+        0.022990697389535394
+      ],
+      "n_seeds_defer_band_empty": 3,
+      "all_seeds": {
+        "fa_suppressed": [
+          0.7802898550724637,
+          0.030080756670422266
+        ],
+        "true_silenced": [
+          0.032116788321167884,
+          0.015136088579071328
+        ],
+        "true_silenced_count": [
+          4.4,
+          2.073644135332772
+        ],
+        "defer_rate": [
+          0.004149377593360996,
+          0.009278290363069666
+        ],
+        "alarm_reduction": [
+          0.5717842323651452,
+          0.022990697389535394
+        ]
+      },
+      "note": "mean/sd over certified seeds only; all_seeds = mean/sd over every seed with uncertified seeds counted as quieting nothing; realized_risk = [mean point, mean CP lo, mean CP hi]"
+    },
+    "0.05": {
+      "certified_seeds": "4/5",
+      "lambda": [
+        0.045510321250185386,
+        0.016474636422765736
+      ],
+      "fa_suppressed": [
+        0.46811594202898554,
+        0.10290195272324092
+      ],
+      "true_silenced": [
+        0.0072992700729927005,
+        0.0
+      ],
+      "true_silenced_count": [
+        1.0,
+        0.0
+      ],
+      "realized_risk": [
+        0.006437352433644961,
+        0.00016296564658651252,
+        0.03531522550074645
+      ],
+      "defer_rate": [
+        0.23132780082987553,
+        0.07287052139461217
+      ],
+      "alarm_reduction": [
+        0.5684647302904564,
+        0.02977738608798203
+      ],
+      "n_seeds_defer_band_empty": 0,
+      "all_seeds": {
+        "fa_suppressed": [
+          0.37449275362318846,
+          0.2275260774988858
+        ],
+        "true_silenced": [
+          0.00583941605839416,
+          0.0032643328138683056
+        ],
+        "true_silenced_count": [
+          0.8,
+          0.44721359549995804
+        ],
+        "defer_rate": [
+          0.29377593360995846,
+          0.15323652014071693
+        ],
+        "alarm_reduction": [
+          0.5634854771784232,
+          0.02808886522170344
+        ]
+      },
+      "note": "mean/sd over certified seeds only; all_seeds = mean/sd over every seed with uncertified seeds counted as quieting nothing; realized_risk = [mean point, mean CP lo, mean CP hi]"
+    },
+    "0.02": {
+      "certified_seeds": "0/5",
+      "lambda": [
+        null,
+        null
+      ],
+      "fa_suppressed": [
+        null,
+        null
+      ],
+      "true_silenced": [
+        null,
+        null
+      ],
+      "true_silenced_count": [
+        null,
+        null
+      ],
+      "realized_risk": [
+        null,
+        null,
+        null
+      ],
+      "defer_rate": [
+        null,
+        null
+      ],
+      "alarm_reduction": [
+        null,
+        null
+      ],
+      "n_seeds_defer_band_empty": 0,
+      "all_seeds": {
+        "fa_suppressed": [
+          0.0,
+          0.0
+        ],
+        "true_silenced": [
+          0.0,
+          0.0
+        ],
+        "true_silenced_count": [
+          0.0,
+          0.0
+        ],
+        "defer_rate": [
+          0.5634854771784232,
+          0.02808886522170344
+        ],
+        "alarm_reduction": [
+          0.5634854771784232,
+          0.02808886522170344
+        ]
+      },
+      "note": "mean/sd over certified seeds only; all_seeds = mean/sd over every seed with uncertified seeds counted as quieting nothing; realized_risk = [mean point, mean CP lo, mean CP hi]"
+    },
+    "0.01": {
+      "certified_seeds": "0/5",
+      "lambda": [
+        null,
+        null
+      ],
+      "fa_suppressed": [
+        null,
+        null
+      ],
+      "true_silenced": [
+        null,
+        null
+      ],
+      "true_silenced_count": [
+        null,
+        null
+      ],
+      "realized_risk": [
+        null,
+        null,
+        null
+      ],
+      "defer_rate": [
+        null,
+        null
+      ],
+      "alarm_reduction": [
+        null,
+        null
+      ],
+      "n_seeds_defer_band_empty": 0,
+      "all_seeds": {
+        "fa_suppressed": [
+          0.0,
+          0.0
+        ],
+        "true_silenced": [
+          0.0,
+          0.0
+        ],
+        "true_silenced_count": [
+          0.0,
+          0.0
+        ],
+        "defer_rate": [
+          0.5634854771784232,
+          0.02808886522170344
+        ],
+        "alarm_reduction": [
+          0.5634854771784232,
+          0.02808886522170344
+        ]
+      },
+      "note": "mean/sd over certified seeds only; all_seeds = mean/sd over every seed with uncertified seeds counted as quieting nothing; realized_risk = [mean point, mean CP lo, mean CP hi]"
+    }
+  },
+  "validity": {
+    "0.10": {
+      "n_splits": 200,
+      "violation_rate": 0.005,
+      "n_certified": 200,
+      "violation_rate_given_certified": 0.005
+    },
+    "0.05": {
+      "n_splits": 200,
+      "violation_rate": 0.005,
+      "n_certified": 131,
+      "violation_rate_given_certified": 0.007633587786259542
+    },
+    "0.02": {
+      "n_splits": 200,
+      "violation_rate": 0.0,
+      "n_certified": 0,
+      "violation_rate_given_certified": null
+    }
+  },
+  "samplesize": {
+    "model": "fcn_sqi",
+    "0.10": {
+      "n_needed_for_80pct_certified": 400,
+      "max_n_tested": 4555
+    },
+    "0.05": {
+      "n_needed_for_80pct_certified": 1600,
+      "max_n_tested": 4555
+    },
+    "0.02": {
+      "n_needed_for_80pct_certified": null,
+      "max_n_tested": 4555
+    }
+  },
+  "external": {
+    "model": "fcn_sqi",
+    "seed": 0,
+    "alpha_used": 0.05,
+    "auc": [
+      0.9278134474763687,
+      0.8947489171918284,
+      0.9598122850469689
+    ],
+    "score": 74.2782152230971,
+    "realized_risk": [
+      0.020134228187919462,
+      0.004171565250226099,
+      0.05771155046603661
+    ],
+    "true_silenced_count": 3,
+    "n_true": 89,
+    "n_quiet": 149,
+    "fa_suppressed": 0.5793650793650794,
+    "guarantee_held": true,
+    "held_by_alpha_all_seeds": {
+      "0.10": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "0.05": [
+        true,
+        null,
+        true,
+        true,
+        true
+      ],
+      "0.02": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "0.01": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "recalibrated": {
+      "alpha": 0.05,
+      "violation_rate": 0.0,
+      "fa_suppressed": 0.0,
+      "certified_rate": 0.0,
+      "n_splits": 100,
+      "by_alpha": {
+        "0.05": {
+          "n_splits": 100,
+          "certified_rate": 0.0,
+          "violation_rate": 0.0,
+          "fa_suppressed": 0.0
+        },
+        "0.10": {
+          "n_splits": 100,
+          "certified_rate": 0.63,
+          "violation_rate": 0.0,
+          "fa_suppressed": 0.3955555555555555
+        }
+      }
+    },
+    "vtac_test_auc_same_seed": 0.9462181318100075
+  },
+  "explain": {
+    "net_model": "fcn_sqi",
+    "net_seed": 0,
+    "alpha_used": 0.05,
+    "deletion_drop_top10": 1.4221640825271606,
+    "deletion_drop_random10": 0.8877590421015296,
+    "deletion_wilcoxon_p": 1.2161989298484002e-29,
+    "deletion_frac_top_gt_random": 0.7033195020746889,
+    "pulse_attr_share_quieted_false": 0.1957707703113556,
+    "pulse_attr_share_sounded_true": 0.1793503612279892,
+    "n_quieted_false": 180,
+    "n_sounded_true": 134,
+    "channel_share_quieted_false": [
+      0.4803958535194397,
+      0.32383349537849426,
+      0.06240721791982651,
+      0.1333635300397873
+    ],
+    "channel_share_sounded_true": [
+      0.44804513454437256,
+      0.3726046085357666,
+      0.05579367280006409,
+      0.12355668097734451
+    ],
+    "channels": [
+      "ecg1",
+      "ecg2",
+      "abp",
+      "ppg"
+    ],
+    "pulse_attr_share_quieted_false_pulse_present": 0.20022010803222656,
+    "pulse_attr_share_sounded_true_pulse_present": 0.203669011592865
+  },
+  "per100": {
+    "alpha": 0.05,
+    "true_sound": 27,
+    "true_defer": 1,
+    "true_quiet": 1,
+    "false_sound": 17,
+    "false_defer": 17,
+    "false_quiet": 37,
+    "exact": {
+      "true_sound": 27.800829875518673,
+      "true_defer": 0.4149377593360996,
+      "true_quiet": 0.2074688796680498,
+      "false_sound": 16.804979253112034,
+      "false_defer": 17.42738589211618,
+      "false_quiet": 37.344398340248965
+    },
+    "counts_test": {
+      "true_sound": 134,
+      "true_defer": 2,
+      "true_quiet": 1,
+      "false_sound": 81,
+      "false_defer": 84,
+      "false_quiet": 180
+    },
+    "method": "largest remainder; a nonzero true_quiet or true_defer always gets >= 1 icon, taken from the non-true cell with the largest rounding surplus (conservative)"
+  },
+  "per100_alt": {
+    "per100_0.10": {
+      "alpha": 0.1,
+      "lambda": 0.19901422560214985,
+      "icons": {
+        "true_sound": 28,
+        "true_defer": 0,
+        "true_quiet": 1,
+        "false_sound": 16,
+        "false_defer": 0,
+        "false_quiet": 55
+      },
+      "exact_per100": {
+        "true_sound": 27.800829875518673,
+        "true_defer": 0.0,
+        "true_quiet": 0.6224066390041494,
+        "false_sound": 16.597510373443985,
+        "false_defer": 0.0,
+        "false_quiet": 54.97925311203319
+      },
+      "counts": {
+        "true_sound": 134,
+        "true_defer": 0,
+        "true_quiet": 3,
+        "false_sound": 80,
+        "false_defer": 0,
+        "false_quiet": 265
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": "E1",
+      "story": "3 a.m., Bed 7",
+      "record": "996dc7",
+      "event": "996dc7_0151",
+      "dataset": "VTaC",
+      "label": "false",
+      "p_true": 0.0039,
+      "decision": "QUIET",
+      "reason": "ECG leads II and V look like noise \u00b7 pulse steady at 62/min on both arterial and pleth waves",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E1.png",
+      "card_clean_png": "results/figures/png/fig_examples_E1_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E1b",
+      "story": "3 a.m., Bed 7",
+      "record": "10edeb",
+      "event": "10edeb_0015",
+      "dataset": "VTaC",
+      "label": "false",
+      "p_true": 0.0035,
+      "decision": "QUIET",
+      "reason": "Arterial pulse steady at 57/min",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E1b.png",
+      "card_clean_png": "results/figures/png/fig_examples_E1b_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E1c",
+      "story": "3 a.m., Bed 7",
+      "record": "8af63e",
+      "event": "8af63e_0202",
+      "dataset": "VTaC",
+      "label": "false",
+      "p_true": 0.0047,
+      "decision": "QUIET",
+      "reason": "Arterial pulse steady at 95/min \u00b7 ECG leads II and V look like noise",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E1c.png",
+      "card_clean_png": "results/figures/png/fig_examples_E1c_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E2",
+      "story": "Bed 9",
+      "record": "8f7c53",
+      "event": "8f7c53_0553",
+      "dataset": "VTaC",
+      "label": "true",
+      "p_true": 0.874,
+      "decision": "SOUND",
+      "reason": "Pleth pulse strength falling \u00b7 lead V shows a clear fast run (169/min) \u00b7 pleth pulse irregular",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E2.png",
+      "card_clean_png": "results/figures/png/fig_examples_E2_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E2b",
+      "story": "Bed 9",
+      "record": "a11da1",
+      "event": "a11da1_7379",
+      "dataset": "VTaC",
+      "label": "true",
+      "p_true": 0.9214,
+      "decision": "SOUND",
+      "reason": "Both leads show a fast run of beats \u00b7 pleth pulse irregular",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E2b.png",
+      "card_clean_png": "results/figures/png/fig_examples_E2b_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E2c",
+      "story": "Bed 9",
+      "record": "8f5f43",
+      "event": "8f5f43_0178",
+      "dataset": "VTaC",
+      "label": "true",
+      "p_true": 0.7927,
+      "decision": "SOUND",
+      "reason": "Pulse irregular on both arterial and pleth waves \u00b7 pleth pulse strength falling",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E2c.png",
+      "card_clean_png": "results/figures/png/fig_examples_E2c_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E3",
+      "story": "Bed 4, the gray zone",
+      "record": "888e8a",
+      "event": "888e8a_0127",
+      "dataset": "VTaC",
+      "label": "true",
+      "p_true": 0.1258,
+      "decision": "DEFER",
+      "reason": "Pleth pulse steady at 101/min",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E3.png",
+      "card_clean_png": "results/figures/png/fig_examples_E3_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E3b",
+      "story": "Bed 4, the gray zone",
+      "record": "e3c4d9",
+      "event": "e3c4d9_0343",
+      "dataset": "VTaC",
+      "label": "false",
+      "p_true": 0.1215,
+      "decision": "DEFER",
+      "reason": "no single clear signal cue",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E3b.png",
+      "card_clean_png": "results/figures/png/fig_examples_E3b_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E3c",
+      "story": "Bed 4, the gray zone",
+      "record": "8c1f64",
+      "event": "8c1f64_0008",
+      "dataset": "VTaC",
+      "label": "false",
+      "p_true": 0.1208,
+      "decision": "DEFER",
+      "reason": "ECG rate 86/min but pleth pulse 30/min",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E3c.png",
+      "card_clean_png": "results/figures/png/fig_examples_E3c_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E4",
+      "story": "Bed 12, the one that got away",
+      "record": "80742f",
+      "event": "80742f_2076",
+      "dataset": "VTaC",
+      "label": "true",
+      "p_true": 0.0011,
+      "decision": "QUIET",
+      "reason": "ECG lead II looks like noise \u00b7 ECG rate 161/min but pulse 65/min on both arterial and pleth waves",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": [
+        {
+          "annotator": 2,
+          "record": "80742f",
+          "event": "80742f_2076",
+          "decision": "TRUE",
+          "is_adjudication": false
+        },
+        {
+          "annotator": 3,
+          "record": "80742f",
+          "event": "80742f_2076",
+          "decision": "TRUE",
+          "is_adjudication": false
+        }
+      ],
+      "card_png": "results/figures/png/fig_examples_E4.png",
+      "card_clean_png": "results/figures/png/fig_examples_E4_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E4b",
+      "story": "Bed 12, the one that got away",
+      "record": "5a5ade",
+      "event": "5a5ade_0686",
+      "dataset": "VTaC",
+      "label": "true",
+      "p_true": 0.1204,
+      "decision": "DEFER",
+      "reason": "no single clear signal cue",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": [
+        {
+          "annotator": 2,
+          "record": "5a5ade",
+          "event": "5a5ade_0686",
+          "decision": "Uncertain",
+          "is_adjudication": false
+        },
+        {
+          "annotator": 1,
+          "record": "5a5ade",
+          "event": "5a5ade_0686",
+          "decision": "TRUE",
+          "is_adjudication": false
+        },
+        {
+          "annotator": 1,
+          "record": "5a5ade",
+          "event": "5a5ade_0686",
+          "decision": "TRUE",
+          "is_adjudication": true
+        }
+      ],
+      "card_png": "results/figures/png/fig_examples_E4b.png",
+      "card_clean_png": "results/figures/png/fig_examples_E4b_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E4c",
+      "story": "Bed 12, the one that got away",
+      "record": "79c471",
+      "event": "79c471_2330",
+      "dataset": "VTaC",
+      "label": "true",
+      "p_true": 0.2357,
+      "decision": "SOUND",
+      "reason": "rhythm consistent with VT",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": [
+        {
+          "annotator": 2,
+          "record": "79c471",
+          "event": "79c471_2330",
+          "decision": "TRUE",
+          "is_adjudication": false
+        },
+        {
+          "annotator": 3,
+          "record": "79c471",
+          "event": "79c471_2330",
+          "decision": "Uncertain",
+          "is_adjudication": false
+        },
+        {
+          "annotator": 2,
+          "record": "79c471",
+          "event": "79c471_2330",
+          "decision": "TRUE",
+          "is_adjudication": true
+        }
+      ],
+      "card_png": "results/figures/png/fig_examples_E4c.png",
+      "card_clean_png": "results/figures/png/fig_examples_E4c_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E5",
+      "story": "A new hospital",
+      "record": "v534s",
+      "event": "v534s",
+      "dataset": "PhysioNet/CinC 2015",
+      "label": "true",
+      "p_true": 0.0007,
+      "decision": "QUIET",
+      "reason": "Pleth pulse steady at 117/min",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E5.png",
+      "card_clean_png": "results/figures/png/fig_examples_E5_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E5b",
+      "story": "A new hospital",
+      "record": "v206s",
+      "event": "v206s",
+      "dataset": "PhysioNet/CinC 2015",
+      "label": "true",
+      "p_true": 0.0425,
+      "decision": "QUIET",
+      "reason": "no single clear signal cue",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E5b.png",
+      "card_clean_png": "results/figures/png/fig_examples_E5b_clean.png",
+      "quick": false
+    },
+    {
+      "id": "E5c",
+      "story": "A new hospital",
+      "record": "v159l",
+      "event": "v159l",
+      "dataset": "PhysioNet/CinC 2015",
+      "label": "true",
+      "p_true": 0.0528,
+      "decision": "QUIET",
+      "reason": "Pleth pulse steady at 98/min",
+      "alpha": 0.05,
+      "lambda": 0.05710978657007221,
+      "t_star": 0.19102171063423157,
+      "model": "fcn_sqi",
+      "seed": 0,
+      "annotators": null,
+      "card_png": "results/figures/png/fig_examples_E5c.png",
+      "card_clean_png": "results/figures/png/fig_examples_E5c_clean.png",
+      "quick": false
+    }
+  ],
+  "night_timeline": {
+    "n": 30,
+    "counts": {
+      "QUIET": 11,
+      "SOUND": 11,
+      "DEFER": 8
+    },
+    "n_true": 6
+  },
+  "warnings": [
+    "DISCLOSURE: Representative seed 0 was chosen post hoc by the rule 'median test Score among seeds that certify at alpha=0.05' (user decision 2026-11-23). The pre-registered plan rule 'median test Score over all seeds' picks seed 1, which does not certify at alpha=0.05 (it misses by one true alarm), so its story would fall back to alpha=0.10 with no DEFER band. 4/5 seeds certify at alpha=0.05. Headline numbers average over seeds (certified seeds only, and all seeds with uncertified seeds counted as quieting nothing); figures, example cards, the per-100 breakdown, the validity re-splits, the external test and the explanations use seed 0."
+  ],
+  "hypotheses": {
+    "H1": {
+      "claim": "<1M-parameter model certifies suppression at alpha=0.05 on VTaC test",
+      "certified_seeds": "4/5",
+      "n_params": 287106,
+      "fa_suppressed": [
+        0.46811594202898554,
+        0.10290195272324092
+      ]
+    },
+    "H2": {
+      "claim": "frozen model + threshold keep realized risk <= alpha on Challenge 2015 VT",
+      "alpha_used": 0.05,
+      "guarantee_held": true,
+      "realized_risk": [
+        0.020134228187919462,
+        0.004171565250226099,
+        0.05771155046603661
+      ],
+      "recalibrated": {
+        "alpha": 0.05,
+        "violation_rate": 0.0,
+        "fa_suppressed": 0.0,
+        "certified_rate": 0.0,
+        "n_splits": 100,
+        "by_alpha": {
+          "0.05": {
+            "n_splits": 100,
+            "certified_rate": 0.0,
+            "violation_rate": 0.0,
+            "fa_suppressed": 0.0
+          },
+          "0.10": {
+            "n_splits": 100,
+            "certified_rate": 0.63,
+            "violation_rate": 0.0,
+            "fa_suppressed": 0.3955555555555555
+          }
+        }
+      }
+    },
+    "H3": {
+      "claim": "attribution is faithful (deletion) and pulse channels weigh more in quieted false alarms",
+      "deletion_top10": 1.4221640825271606,
+      "deletion_random10": 0.8877590421015296,
+      "deletion_p": 1.2161989298484002e-29,
+      "pulse_share_quieted_false": 0.20022010803222656,
+      "pulse_share_sounded_true": 0.203669011592865
+    },
+    "H4": {
+      "claim": "a general vision-language model reading the strip underperforms the small CNN",
+      "model": "Qwen3.6 35B-A3B",
+      "auc": 0.6546070030678091,
+      "score": 46.02739726027397,
+      "kappa": 0.24188099876673408,
+      "m2_seed_auc": 0.9462181318100075,
+      "m2_seed_score": 80.56680161943319,
+      "held": true
+    }
+  }
+}

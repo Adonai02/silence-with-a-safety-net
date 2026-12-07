@@ -1,0 +1,42 @@
+{
+  "id": "E4b",
+  "story": "Bed 12, the one that got away",
+  "record": "5a5ade",
+  "event": "5a5ade_0686",
+  "dataset": "VTaC",
+  "label": "true",
+  "p_true": 0.1204,
+  "decision": "DEFER",
+  "reason": "no single clear signal cue",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": [
+    {
+      "annotator": 2,
+      "record": "5a5ade",
+      "event": "5a5ade_0686",
+      "decision": "Uncertain",
+      "is_adjudication": false
+    },
+    {
+      "annotator": 1,
+      "record": "5a5ade",
+      "event": "5a5ade_0686",
+      "decision": "TRUE",
+      "is_adjudication": false
+    },
+    {
+      "annotator": 1,
+      "record": "5a5ade",
+      "event": "5a5ade_0686",
+      "decision": "TRUE",
+      "is_adjudication": true
+    }
+  ],
+  "card_png": "results/figures/png/fig_examples_E4b.png",
+  "card_clean_png": "results/figures/png/fig_examples_E4b_clean.png",
+  "quick": false
+}

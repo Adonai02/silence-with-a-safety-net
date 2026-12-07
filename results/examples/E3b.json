@@ -1,0 +1,20 @@
+{
+  "id": "E3b",
+  "story": "Bed 4, the gray zone",
+  "record": "e3c4d9",
+  "event": "e3c4d9_0343",
+  "dataset": "VTaC",
+  "label": "false",
+  "p_true": 0.1215,
+  "decision": "DEFER",
+  "reason": "no single clear signal cue",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": null,
+  "card_png": "results/figures/png/fig_examples_E3b.png",
+  "card_clean_png": "results/figures/png/fig_examples_E3b_clean.png",
+  "quick": false
+}

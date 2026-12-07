@@ -1,0 +1,20 @@
+{
+  "id": "E3c",
+  "story": "Bed 4, the gray zone",
+  "record": "8c1f64",
+  "event": "8c1f64_0008",
+  "dataset": "VTaC",
+  "label": "false",
+  "p_true": 0.1208,
+  "decision": "DEFER",
+  "reason": "ECG rate 86/min but pleth pulse 30/min",
+  "alpha": 0.05,
+  "lambda": 0.05710978657007221,
+  "t_star": 0.19102171063423157,
+  "model": "fcn_sqi",
+  "seed": 0,
+  "annotators": null,
+  "card_png": "results/figures/png/fig_examples_E3c.png",
+  "card_clean_png": "results/figures/png/fig_examples_E3c_clean.png",
+  "quick": false
+}

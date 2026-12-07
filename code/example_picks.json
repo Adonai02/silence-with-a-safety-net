@@ -1,0 +1,14 @@
+{
+  "_doc": "Eyeballed primary card per slot (plan/code/PLAN.md §10.1 asks for a visual check). The E1/E2 picks were eyeballed by the AI code session (not a human) from contact sheets of the rule's candidates; the user or the slides session may override. A pick is used only if it still satisfies the slot's rule for the representative seed; otherwise 08_examples.py warns and falls back to the rule. null = use the rule.",
+  "picks": {
+    "E1": "996dc7_0151",
+    "E2": "8f7c53_0553",
+    "E3": null,
+    "E4": null,
+    "E5": null
+  },
+  "why": {
+    "E2": "Sinus rhythm, then sustained VT from -5 s to +6 s; the pleth pulse flattens during the VT and returns when it ends. The rule's tier-0 picks have noisy arterial baselines or non-pulsatile pleth (eyeballed 2026-11-23).",
+    "E1": "Noise bursts on both ECG leads inside the model window while the arterial and pleth pulses stay steady at 62/min: the README 'Bed 7' story. Rule's seed-0 pick 10edeb_0015 has a partial pleth dropout (eyeballed 2026-11-23)."
+  }
+}
